@@ -22,6 +22,7 @@ The security repair is separate commit `85d5b23`: Next.js and matching lint conf
 - Offline documentation test failed with Network is unavailable before archive serving.
 - Screenshot component test failed because ProductScreenshot was undefined before implementation.
 - Historical-document metadata test failed on the previous Korean title before adding explicit historical labels.
+- Provider/privacy assertions failed on the old absolute no-network/telemetry copy before narrowing it to the public release evidence; the final OpenScene desktop/mobile and 41-route checks passed again.
 - Mobile browser axe found an unfocusable horizontally scrolling Proxmox command; adding keyboard focus and a visible outline resolved it.
 
 ## Final local verification

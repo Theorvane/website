@@ -81,19 +81,20 @@ describe("OpenScene homepage", () => {
 		expect(screen.getByText(/asks for approval/i)).toBeTruthy();
 	});
 
-	it("describes provider choice, including running with no account at all", () => {
+	it("describes supported provider choice and the local model boundary", () => {
 		render(createElement(HomePage));
 
 		const providers = screen.getByRole("region", { name: /providers/i });
 		expect(providers.textContent).toMatch(/supported connected provider/i);
 		expect(providers.textContent).toMatch(/ollama/i);
-		expect(providers.textContent).toMatch(/no account/i);
+		expect(providers.textContent).toMatch(/provider account/i);
+		expect(providers.textContent).not.toMatch(/no network call/i);
 	});
 
 	it("keeps the privacy boundary to what the application enforces", () => {
 		render(createElement(HomePage));
 
-		expect(screen.getByText(/no account, no telemetry/i)).toBeTruthy();
+		expect(screen.getByText(/Projects, imported media, transcripts and exports stay on your device/i)).toBeTruthy();
 		// The app does call connected providers, so the old absolute claim must not return.
 		expect(screen.queryByText(/no cloud upload, analytics, or accounts are built into the application/i)).toBeNull();
 		expect(screen.getByText(/only when you ask it to/i)).toBeTruthy();

@@ -29,12 +29,12 @@ const agentTools = [
 
 const faq = [
 	["Does it cost anything?", "OpenScene is free and MIT licensed. Model providers bill you directly if you connect one; the project never sits between you and them."],
-	["Do I need an AI subscription?", "No. The agent runs against a local Ollama model with no account, no key, and no network call. Cloud providers are there if you prefer them."],
+	["Do I need an AI subscription?", "No remote provider subscription is required for a configured local Ollama model. You can also connect a supported provider or installed CLI runtime; access and charges depend on that connection."],
 	["Which providers can I use?", "Connect a supported provider, configure a local Ollama model, or use a supported installed Claude Code or Codex CLI runtime. Available tools and charges depend on the connection. Antigravity and OpenCode CLI connections remain unavailable."],
-	["Where does my footage go?", "Into the project folder you chose, and nowhere else. A provider only ever receives what you ask the agent to send it."],
-	["Do I need FFmpeg?", "Yes, for export. OpenScene drives the FFmpeg on your machine rather than bundling its own, and refuses to start an export it cannot complete."],
+	["Where does my footage go?", "Projects, imported media, transcripts and exports are stored locally. Authorized connected-model requests can send project context, sampled frames and transcripts to your selected provider."],
+	["Do I need FFmpeg?", "Yes. Configure FFmpeg under Settings → Local Tools for export. Titles and captions need a build with drawtext. Program Monitor is a best-effort preview; the saved FFmpeg MP4 is the supported final output."],
 	["Is there an installer?", `Yes. Release ${releaseVersion} includes macOS, Windows, and Linux builds. macOS builds are signed with a Developer ID certificate but are not notarized by Apple, and macOS may block opening. Windows and Linux builds are unsigned. Read the release notes for platform limits; installed-app opening and update installation remain unverified.`],
-	["How do updates reach me?", "The application checks for a published release and asks before it updates. Nothing is downloaded or replaced without your answer, and a build you run from source updates when you pull and rebuild."],
+	["How do updates reach me?", "Use the explicit update-check, download and installation controls. Installed-app opening and update installation remain unverified; source checkouts update when you pull and rebuild."],
 ] as const;
 
 /** Platform order follows the desktop share the project sees, not alphabetical order. */
@@ -94,7 +94,7 @@ export default function HomePage() {
 			<section className="agent shell" id="agent" aria-label="What the agent can do">
 				<p className="eyebrow">Not a copilot that writes suggestions</p>
 				<h2>It operates the editor.</h2>
-				<p className="lede">The agent reaches your project through a typed tool surface in the main process — the same operations the interface uses, with no shell access and no path handling in the browser layer.</p>
+				<p className="lede">The agent uses registered, structured project tools. The main process resolves authorized project and asset IDs and validates editing operations before saving changes.</p>
 				<ul className="tool-list">{agentTools.map(([label, tools]) => <li key={label}><span>{label}</span><code>{tools}</code></li>)}</ul>
 				<p className="note">Anything that writes to your project or starts a job <strong>asks for approval</strong> before it runs. Read-only calls go through immediately. Conversations are kept per project as sessions you can switch between or delete.</p>
 			</section>
@@ -106,8 +106,8 @@ export default function HomePage() {
 					<p className="lede">Use a supported connected provider, a configured local model, or an installed CLI runtime. Choose in Settings; available tools depend on the selected connection.</p>
 				</div>
 				<dl className="provider-grid">
-					<div><dt>Local</dt><dd><ExternalLink href={ollamaUrl}>Ollama</ExternalLink> runs on your machine with no account, no key, and no network call.</dd></div>
-					<div><dt>API key</dt><dd>Connect a provider in Settings. Keys are written to main-process safe storage and never reach the interface.</dd></div>
+					<div><dt>Local</dt><dd><ExternalLink href={ollamaUrl}>Ollama</ExternalLink> runs a configured model locally without requiring a remote provider account. Model availability and hardware still matter.</dd></div>
+					<div><dt>API key</dt><dd>Connect a supported provider in Settings. Authorized requests use that connection; provider access and charges depend on your account.</dd></div>
 					<div><dt>Installed CLI</dt><dd>Supported Claude Code and Codex CLI connections use the editor approval flow. Antigravity and OpenCode remain unavailable.</dd></div>
 					<div><dt>Editing scope</dt><dd>OpenScene edits supplied footage. Source-video generation, voice synthesis, production boards and mobile apps are outside the active scope.</dd></div>
 				</dl>
@@ -116,7 +116,7 @@ export default function HomePage() {
 			<section className="local shell" id="local-first">
 				<p className="eyebrow">A boundary you can read in the source</p>
 				<h2>Your footage is not the product.</h2>
-				<p>No account, no telemetry, no analytics, and no crash reporting. The app reaches a provider <strong>only when you ask it to</strong>, using a provider you connected yourself.</p>
+				<p>Projects, imported media, transcripts and exports stay on your device. The app reaches a connected model <strong>only when you ask it to</strong>, using your chosen connection.</p>
 				<p>Projects, media, transcripts and exports are stored locally. Authorized connected-model requests may send project context, sampled frames and transcripts to the chosen provider. Local storage does not make every model request local.</p>
 				<ExternalLink href={repositoryUrl}>Inspect the source ↗</ExternalLink>
 			</section>
