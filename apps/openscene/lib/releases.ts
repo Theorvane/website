@@ -6,7 +6,7 @@
  * fails if the version and the filenames drift apart — bumping a release is a
  * single edit to `version` plus the filenames below.
  */
-export const releaseVersion = "0.3.0";
+export const releaseVersion = "0.11.0";
 
 export const releaseTag = `v${releaseVersion}` as const;
 
@@ -24,7 +24,7 @@ export interface ReleaseAsset {
 export const releaseAssets: readonly ReleaseAsset[] = [
 	{ platform: "macos", variant: "Apple Silicon", file: `OpenScene-${releaseVersion}-arm64.dmg` },
 	{ platform: "macos", variant: "Intel", file: `OpenScene-${releaseVersion}.dmg` },
-	{ platform: "windows", variant: "Installer", file: `OpenScene.Setup.${releaseVersion}.exe` },
+	{ platform: "windows", variant: "Installer", file: `OpenScene-Setup-${releaseVersion}.exe` },
 	{ platform: "linux", variant: "AppImage", file: `openscene-${releaseVersion}-x86_64.AppImage` },
 	{ platform: "linux", variant: "deb", file: `openscene-${releaseVersion}-amd64.deb` },
 ];

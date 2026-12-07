@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import "@theorvane/design-tokens/tokens.css";
+import "@theorvane/ui/showcase.css";
+import "@theorvane/ui/landing.css";
 import "./globals.css";
 
 const siteUrl = new URL("https://planguard.theorvane.tech");
-const title = "PlanGuard — see the blast radius of a Terraform change before it merges";
-const description = "PlanGuard is an AI-assisted infrastructure change review platform for Terraform pull requests. It reads the plan, surfaces the real risk — destroys, replacements, permission and network changes — before merge, and leaves the apply in your team's hands.";
+const title = "PlanGuard — Terraform plan review in GitHub Actions";
+const description = "Terraform-plan review in GitHub Actions with optional bring-your-own AI explanation. Deterministic policy owns verdicts; your team owns apply.";
 
 export const metadata: Metadata = {
 	metadataBase: siteUrl,

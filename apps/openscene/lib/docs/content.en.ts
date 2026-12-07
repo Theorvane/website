@@ -7,7 +7,7 @@ const platformLabels: Record<Platform, string> = { macos: "macOS", windows: "Win
 export const enStrings: LocaleStrings = {
 	indexTitle: "OpenScene documentation",
 	indexSummary: "Download OpenScene or run it from source, learn the workspace and timeline, put the Edit Agent to work, and connect only the model providers you want.",
-	indexLede: "OpenScene ships packaged builds for macOS, Windows, and Linux, and still runs from source. Everything documented here is behaviour this build actually has; planned work is called out as not yet available.",
+	indexLede: "OpenScene ships packaged builds for macOS, Windows, and Linux, and still runs from source. These pages preserve an older usage guide; use the linked current versioned documentation for the released feature boundary.",
 	sidebarLabel: "Documentation",
 	onThisPage: "On this page",
 	previous: "Previous",
@@ -60,7 +60,7 @@ const install: DocPage = {
 		{ kind: "heading", text: "Download a packaged build" },
 		{ kind: "paragraph", text: `Packaged builds are published for macOS, Windows, and Linux on every release. ${releaseTag} is current:` },
 		{ kind: "table", head: ["Platform", "Build", "File"], rows: releaseAssets.map((asset) => [platformLabels[asset.platform], asset.variant, `[${asset.file}](${downloadUrl(asset)})`]) },
-		{ kind: "note", tone: "info", text: "The macOS builds are signed with a Developer ID certificate and notarized by Apple, so they open normally. The Windows builds are unsigned: SmartScreen warns on first run, and **More info → Run anyway** starts them. The Linux builds are unsigned, which is normal for AppImage and deb." },
+		{ kind: "note", tone: "info", text: "Current macOS builds are Developer ID signed but **not notarized by Apple**. macOS may block opening; installed-app opening and updates remain unverified. Windows and Linux builds are unsigned. Read the current release notes before installing; a package asset is not proof of platform approval." },
 		{ kind: "paragraph", text: `Every platform still needs FFmpeg for export — see [Pointing at your FFmpeg](#pointing-at-your-ffmpeg) below. The rest of this page covers running from source, which stays supported alongside the packaged builds.` },
 		{ kind: "heading", text: "Prerequisites" },
 		{ kind: "list", items: [

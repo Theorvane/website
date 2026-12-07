@@ -7,6 +7,10 @@ import HomePage from "../app/page";
 const github = "https://github.com/Theorvane/labfox";
 
 describe("LabFox homepage", () => {
+	it("makes the verified Windows release the direct primary action", () => {
+		render(createElement(HomePage));
+		expect(screen.getByRole("link", { name: "Download Windows build ↗" }).getAttribute("href")).toBe("https://github.com/Theorvane/LabFox/releases/download/v0.1.9/labfox-windows-x64-setup.exe");
+	});
 	it("renders the brand promise and accessible landmarks", () => {
 		render(createElement(HomePage));
 

@@ -142,7 +142,7 @@ export async function getDocument(route: string): Promise<RepositoryDocument | u
   const edition = findEdition(route);
   if (!edition) return undefined;
   const markdown = await readTrustedText(cacheRoot, edition.sourcePath);
-  return { document: edition.document, locale: edition.locale, markdown, sourceUrl: `https://github.com/Theorvane/type-chain/blob/${sourceCommit}/${edition.sourcePath}`, ...parseDocument(markdown, edition.document, edition.sourcePath) };
+  return { document: edition.document, locale: edition.locale, markdown, sourceUrl: `https://github.com/Theorvane/website/blob/dev/apps/type-chain/docs-snapshot/${edition.sourcePath}`, ...parseDocument(markdown, edition.document, edition.sourcePath) };
 }
 
 /** Every document published in one locale, in manifest order. */

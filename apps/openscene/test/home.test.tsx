@@ -60,13 +60,13 @@ describe("OpenScene homepage", () => {
 		const { container } = render(createElement(HomePage));
 
 		expect(container.textContent).not.toMatch(/no installer yet|no packaged (build|installer)/i);
-		expect(container.textContent).toMatch(/signed with a Developer ID certificate and notarized/i);
+		expect(container.textContent).toMatch(/signed with a Developer ID certificate but are not notarized/i);
 	});
 
 	it("names the capabilities the application actually ships", () => {
 		render(createElement(HomePage));
 
-		for (const capability of ["Edit", "Delegate", "Watch", "Generate", "Connect", "Keep"]) {
+		for (const capability of ["Edit", "Delegate", "Watch", "Review", "Connect", "Keep"]) {
 			expect(screen.getAllByRole("heading", { name: new RegExp(capability, "i") }).length).toBeGreaterThan(0);
 		}
 	});
@@ -77,23 +77,24 @@ describe("OpenScene homepage", () => {
 		const agentSection = screen.getByRole("region", { name: /what the agent can do/i });
 		expect(agentSection.textContent).toContain("addClipToTimeline");
 		expect(agentSection.textContent).toContain("watchProjectVideo");
-		expect(agentSection.textContent).toContain("importGeneratedResult");
+		expect(agentSection.textContent).toContain("AutoClip");
 		expect(screen.getByText(/asks for approval/i)).toBeTruthy();
 	});
 
-	it("describes provider choice, including running with no account at all", () => {
+	it("describes supported provider choice and the local model boundary", () => {
 		render(createElement(HomePage));
 
 		const providers = screen.getByRole("region", { name: /providers/i });
-		expect(providers.textContent).toMatch(/models\.dev/i);
+		expect(providers.textContent).toMatch(/supported connected provider/i);
 		expect(providers.textContent).toMatch(/ollama/i);
-		expect(providers.textContent).toMatch(/no account/i);
+		expect(providers.textContent).toMatch(/provider account/i);
+		expect(providers.textContent).not.toMatch(/no network call/i);
 	});
 
 	it("keeps the privacy boundary to what the application enforces", () => {
 		render(createElement(HomePage));
 
-		expect(screen.getByText(/no account, no telemetry/i)).toBeTruthy();
+		expect(screen.getByText(/Projects, imported media, transcripts and exports stay on your device/i)).toBeTruthy();
 		// The app does call connected providers, so the old absolute claim must not return.
 		expect(screen.queryByText(/no cloud upload, analytics, or accounts are built into the application/i)).toBeNull();
 		expect(screen.getByText(/only when you ask it to/i)).toBeTruthy();

@@ -1,6 +1,6 @@
 import { defaultDocumentLocale, type DocumentEdition, documentGroups, documentLocales, type DocumentLocale, type PublicDocument } from "./types";
 
-// Canonical TypeChain documentation released on immutable main.
+// Original source identity of the reviewed public-site documentation archive.
 export const sourceCommit = "90152f97834dacfe7211786bc98227185950e2e0";
 
 const documents: readonly PublicDocument[] = [

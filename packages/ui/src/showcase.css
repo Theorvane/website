@@ -1,0 +1,26 @@
+.product-screenshot { min-width: 0; margin: 0; }
+.product-screenshot > img { display: block; width: 100%; height: auto; border: 1px solid var(--showcase-line, #ffffff2b); border-radius: 12px; }
+.product-screenshot figcaption { margin-top: 1rem; font-size: .75rem; line-height: 1.65; color: var(--showcase-muted, inherit); }
+.product-screenshot figcaption a { display: inline; text-underline-offset: 3px; }
+.workflow-illustration { margin: 0; min-width: 0; border: 1px solid var(--line, #ffffff2b); border-radius: 18px; padding: clamp(1.25rem, 3vw, 2.5rem); }
+.workflow-illustration figcaption { margin-bottom: 1.5rem; font: 600 .7rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+.workflow-illustration ol { display: grid; gap: .8rem; margin: 0; padding: 0; list-style-position: inside; }
+.workflow-illustration li { padding: 1rem; border: 1px solid var(--line, #ffffff2b); border-radius: 8px; font-size: .9rem; }
+.workflow-illustration pre { margin: 1.5rem 0 0; max-width: 100%; overflow: auto; font-size: .75rem; line-height: 1.7; }
+.product-screenshot img, .workflow-illustration { scroll-margin-top: 2rem; }
+.workflow-section { padding-block:clamp(3rem,6vw,6rem); }
+.workflow-heading { max-width:48rem; margin-bottom:2.5rem; }
+.workflow-heading h2 { margin:1rem 0; font-size:clamp(2.3rem,4.5vw,4.5rem); line-height:1.05; letter-spacing:-.055em; }
+.workflow-heading > p:last-child { color:var(--workflow-muted,var(--muted,var(--mist,inherit))); line-height:1.75; }
+.workflow-steps { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem; padding:0; margin:0; list-style:none; }
+.workflow-steps--3 { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.workflow-steps > li { min-width:0; border-top:1px solid var(--workflow-line,var(--line,#ffffff2b)); }
+.workflow-steps article { min-width:0; padding:1.5rem 0; }
+.workflow-steps__number { font:600 .7rem var(--font-mono); letter-spacing:.1em; color:var(--workflow-accent,var(--blue,var(--accent,inherit))); }
+.workflow-steps h3 { margin:1.5rem 0 1rem; font-size:1.65rem; line-height:1.2; letter-spacing:-.04em; }
+.workflow-steps p:not(.workflow-steps__number) { color:var(--workflow-muted,var(--muted,var(--mist,inherit))); line-height:1.75; font-size:.95rem; }
+.workflow-steps pre { max-width:100%; overflow:auto; margin:1.5rem 0 .5rem; padding:1.25rem; box-shadow:none; border:0; border-radius:6px; background:var(--code,#17202b); color:#edf5ff; font-size:.75rem; line-height:1.7; }
+.workflow-steps pre:focus-visible { outline:3px solid var(--workflow-accent,var(--blue,var(--accent,#b81954))); outline-offset:4px; }
+.workflow-evidence { display:inline-flex; align-items:center; min-height:44px; font-size:.8rem; line-height:1.6; text-underline-offset:4px; }
+@media(max-width:760px) { .workflow-steps,.workflow-steps--3 { grid-template-columns:1fr; gap:0; }.workflow-heading { margin-bottom:1.5rem; } }
+@media (prefers-reduced-motion: reduce) { .product-screenshot *, .workflow-illustration * { animation: none; transition: none; } }

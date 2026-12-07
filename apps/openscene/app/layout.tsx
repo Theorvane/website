@@ -1,17 +1,19 @@
 import type { Metadata } from "next";
 import "@theorvane/design-tokens/tokens.css";
+import "@theorvane/ui/showcase.css";
 import "./globals.css";
+import "./landing.css";
 
 const siteUrl = new URL("https://openscene.app");
 const title = "OpenScene — the local-first video editor that edits with you";
-const description = "An open-source desktop video editor with an AI agent that operates the timeline — cut, generate voice and video, and export with your own FFmpeg. Your media stays on your machine.";
+const description = "An open-source desktop video editor with an editing assistant, timeline, connected canvas, transcript-grounded shorts and local FFmpeg export. Connected models may receive authorized project context.";
 
 export const metadata: Metadata = {
 	metadataBase: siteUrl,
 	title,
 	description,
 	applicationName: "OpenScene",
-	keywords: ["OpenScene", "AI video editor", "AI agent", "local-first", "video editor", "video generation", "text to speech", "Electron", "open source"],
+	keywords: ["OpenScene", "AI video editor", "AI agent", "local-first", "video editor", "timeline", "node canvas", "Electron", "open source"],
 	authors: [{ name: "Theorvane", url: "https://theorvane.tech" }],
 	creator: "Theorvane",
 	publisher: "Theorvane",

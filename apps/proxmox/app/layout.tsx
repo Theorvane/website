@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import "@theorvane/design-tokens/tokens.css";
+import "@theorvane/ui/showcase.css";
+import "@theorvane/ui/landing.css";
 import "./globals.css";
 
 const siteUrl = new URL("https://proxmox.theorvane.tech");
 const title = "Proxmox MCP — a safety-gated MCP server for Proxmox VE";
-const description = "Proxmox MCP is a safety-gated Model Context Protocol server for the Proxmox VE API. Let an AI agent list nodes, VMs, and containers and read status, while every mutating operation stays behind explicit, auditable boundaries.";
+const description = "A safety-gated local stdio MCP server for Proxmox VE. Install the verified release archive, keep TLS enabled, and authorize through Proxmox RBAC.";
 
 export const metadata: Metadata = {
 	metadataBase: siteUrl,

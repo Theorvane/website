@@ -4,12 +4,12 @@ export const alt = "Proxmox MCP — a safety-gated MCP server for Proxmox VE";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-// The site's own cool teal-ink palette, echoing the cyan accent on the landing page.
-const ink = "#eaf6f6";
-const ground = "#06110f";
-const glow = "#08312f";
-const accent = "#22d3ee";
-const muted = "#8fb0b0";
+// Match the product landing palette.
+const ink = "#edf8fa";
+const ground = "#07151c";
+const glow = "#0e3037";
+const accent = "#79e5ec";
+const muted = "#abc1ca";
 
 export default function OpenGraphImage() {
 	return new ImageResponse(
@@ -40,7 +40,7 @@ export default function OpenGraphImage() {
 						<div style={{ display: "flex", color: accent }}>behind a safety gate.</div>
 					</div>
 					<div style={{ display: "flex", fontSize: 30, lineHeight: 1.45, color: muted, maxWidth: 940 }}>
-						An MCP server for the Proxmox VE API — reads stay open, every mutation stays behind explicit, auditable boundaries.
+						Local stdio tools for Proxmox VE, with verified TLS, exact destructive-action confirmation and Proxmox RBAC.
 					</div>
 				</div>
 

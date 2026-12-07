@@ -1,15 +1,15 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "PlanGuard — see the blast radius of a Terraform change before it merges";
+export const alt = "PlanGuard — Terraform plan review in GitHub Actions";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-// The site's own cool-dark palette, echoing the rose accent on the landing page.
-const ink = "#f7ecef";
-const ground = "#0c0709";
-const glow = "#2a0912";
-const accent = "#e11d48";
-const muted = "#b39aa2";
+// Match the product landing palette.
+const ink = "#242a2e";
+const ground = "#f7f6f1";
+const glow = "#f0e2da";
+const accent = "#af3832";
+const muted = "#5b6267";
 
 export default function OpenGraphImage() {
 	return new ImageResponse(
@@ -40,7 +40,7 @@ export default function OpenGraphImage() {
 						<div style={{ display: "flex", color: accent }}>before you apply.</div>
 					</div>
 					<div style={{ display: "flex", fontSize: 30, lineHeight: 1.45, color: muted, maxWidth: 940 }}>
-						Read the plan for every pull request — destroys, replacements, IAM and network changes — before it merges.
+						Terraform-plan review in GitHub Actions, with optional AI explanation. You keep the apply.
 					</div>
 				</div>
 
