@@ -5,6 +5,7 @@ The approved output directory must not already exist. Only the canonical public
 site is fetched, without credentials, redirects, subresources, or scripts.
 """
 import hashlib
+from datetime import date
 import json
 from pathlib import Path
 import re
@@ -109,9 +110,9 @@ def main():
         target = output_dir / source_path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(markdown)
-        evidence.append({"route": route, "sourcePath": source_path, "url": url, "htmlSha256": hashlib.sha256(html).hexdigest(), "renderedTextSha256": hashlib.sha256(text.encode()).hexdigest(), "sha256": hashlib.sha256(markdown.encode()).hexdigest()})
+        evidence.append({"route": route, "sourcePath": source_path, "url": url, "htmlSha256": hashlib.sha256(html).hexdigest(), "renderedTextSha256": hashlib.sha256(text.encode()).hexdigest(), "sha256": hashlib.sha256(markdown.encode()).hexdigest(), "headingAnchors": [heading["id"] for heading in article.select("h2[id], h3[id]")], "links": [link["href"] for link in article.select("a[href]")]})
         print(route)
-    (output_dir / "provenance.json").write_text(json.dumps({"capturedOn": "2026-12-07", "originalSourceCommit": "90152f97834dacfe7211786bc98227185950e2e0", "license": "MIT", "documents": evidence}, indent=2) + "\n")
+    (output_dir / "provenance.json").write_text(json.dumps({"capturedOn": date.today().isoformat(), "originalSourceCommit": "90152f97834dacfe7211786bc98227185950e2e0", "license": "MIT", "documents": evidence}, indent=2) + "\n")
 
 
 if __name__ == "__main__":

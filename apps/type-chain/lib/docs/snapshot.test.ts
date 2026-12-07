@@ -23,7 +23,7 @@ describe("public documentation snapshot", () => {
 	});
 	it("preserves the rendered text of every previously public article", async () => {
 		const provenance = JSON.parse(await readFile(resolve("docs-snapshot/provenance.json"), "utf8")) as {
-			documents: { route: string; renderedTextSha256: string }[];
+			documents: { route: string; renderedTextSha256: string; headingAnchors: string[]; links: string[] }[];
 		};
 		for (const article of await getAllDocuments()) {
 			const container = document.createElement("div");
@@ -36,7 +36,10 @@ describe("public documentation snapshot", () => {
 				if (text) chunks.push(text);
 			}
 			const digest = createHash("sha256").update(chunks.join(" ")).digest("hex");
-			expect(digest, article.document.route).toBe(provenance.documents.find((entry) => entry.route === article.document.route)?.renderedTextSha256);
+			const source = provenance.documents.find((entry) => entry.route === article.document.route)!;
+			expect(digest, article.document.route).toBe(source.renderedTextSha256);
+			expect([...container.querySelectorAll("h2[id], h3[id]")].map((node) => node.id)).toEqual(source.headingAnchors);
+			expect([...container.querySelectorAll("a[href]")].map((node) => node.getAttribute("href"))).toEqual(source.links);
 		}
 	});
 	it("rejects tampering and paths outside the reviewed archive", async () => {
