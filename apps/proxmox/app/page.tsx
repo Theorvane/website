@@ -66,10 +66,11 @@ export default function HomePage() {
 						<p className="hero__meta">Local stdio · verified TLS · Proxmox RBAC</p>
 					</div>
 					<figure className="workflow-illustration"><figcaption>Connection illustration / local stdio</figcaption><ol><li>Your MCP host</li><li>Proxmox MCP · declared tools</li><li>HTTPS · Proxmox token and RBAC</li><li>Your Proxmox VE cluster</li></ol><pre tabIndex={0} aria-label="Verified release installation command"><code>{`# Download both assets from the v0.1.1 release
+# Paste this whole block into a POSIX shell.
 proxmox_release=https://github.com/Theorvane/proxmox-mcp/releases/download/v0.1.1
-curl -fLO "$proxmox_release/proxmox-mcp-0.1.1.tar.gz"
-curl -fLO "$proxmox_release/proxmox-mcp-0.1.1.tar.gz.sha256"
-shasum -a 256 -c proxmox-mcp-0.1.1.tar.gz.sha256
+curl -fLO "$proxmox_release/proxmox-mcp-0.1.1.tar.gz" &&
+curl -fLO "$proxmox_release/proxmox-mcp-0.1.1.tar.gz.sha256" &&
+shasum -a 256 -c proxmox-mcp-0.1.1.tar.gz.sha256 &&
 tar -xzf proxmox-mcp-0.1.1.tar.gz
 # Continue with the host configuration guide below`}</code></pre><ExternalLink className="workflow-evidence" href="https://github.com/Theorvane/proxmox-mcp/blob/v0.1.1/README.md">Release assets and MCP host configuration ↗</ExternalLink></figure>
 				</div>

@@ -27,7 +27,7 @@ The security repair is separate commit `85d5b23`: Next.js and matching lint conf
 
 ## Final local verification
 
-- `npm test`: 217 tests passed across root contracts and application/shared UI suites; all nine workspace tasks succeeded.
+- `npm test`: 220 tests passed across root contracts and application/shared UI suites; all nine workspace tasks succeeded.
 - `npm run lint`, `npm run typecheck`: all nine workspace tasks passed.
 - `npm run build`: all seven applications passed, with documentation routes generated.
 - `npm audit --omit=dev --audit-level=high`: zero vulnerabilities.
@@ -49,3 +49,7 @@ The independent review of a2cad13a was COMMENTED, with no newly introduced block
 ## TypeChain deployment cache repair
 
 The owner supplied ENOENT at `/vercel/path0/apps/type-chain/.generated-docs/docs/api/decorator-api.md`. Removing `.next` and `.generated-docs`, then running the root filtered build reproduced a full Turbo cache hit with all fourteen traced generated files absent. The tracked public snapshot has thirteen regular, checksum-verified article files and no symlinks. npm `prebuild` ordering is correct on an uncached build; Turbo skips that whole command on a cache hit. The shared build outputs omitted `.generated-docs/**`. Adding that output preserves both TypeChain and TypeMCP generated documents. A real isolated Turbo fixture failed with the same ENOENT before the fix and passed afterward. An actual forced TypeChain build from missing output directories passed with zero cache hits; deleting outputs again and restoring the new cache produced all fourteen regular traced files and the decorator API HTML. Vercel project settings and full build-command logs remain unavailable; deployment verification is recorded separately rather than inferred from the local reproduction.
+
+## Independent review checksum correction
+
+Review discussion r4821613048 identified that the displayed Proxmox shell block extracted after checksum failure and returned success. Real benign tarball execution tests passed with a good checksum but failed for mismatched/missing checksums before the correction. Chaining both downloads, checksum verification and extraction with `&&` makes the documented whole-block POSIX-shell invocation fail nonzero before extraction on either failure. The tests execute the displayed block using real shasum/tar and a local-only download transport, asserting extracted marker presence only for the valid archive. No network or real infrastructure is used.
