@@ -10,7 +10,7 @@ test("root workspace defines public website apps and quality gates", async () =>
 	assert.equal(manifest.private, true);
 	assert.ok(manifest.packageManager?.startsWith("npm@"));
 	assert.deepEqual(manifest.workspaces, ["apps/*", "packages/*"]);
-	assert.deepEqual(manifest.overrides, { postcss: "8.5.21", sharp: "0.35.3" });
+	assert.deepEqual(manifest.overrides, { postcss: "8.5.23", nanoid: "3.3.18", "source-map-js": "1.2.2", sharp: "0.35.6" });
 	assert.ok(manifest.scripts?.lint);
 	assert.ok(manifest.scripts?.typecheck);
 	assert.ok(manifest.scripts?.test);

@@ -25,3 +25,7 @@ Root documentation-source availability and dependency remediation require follow
 ## Documentation-source repair
 
 Coordinator approved a public-only archive after relocation research. Public npm metadata still names the unavailable original repository; existing production articles return HTTP 200. The public package artifact contains the Theorvane MIT permission notice, retained with the archive. Thirteen public articles were captured without credentials, and every rendered article text digest matches the original public page. Red: the offline source test failed with Network is unavailable before implementation. Green: local snapshot serving, tamper/traversal rejection, and all-article text equivalence pass; TypeChain tests pass. No nonpublic source was fetched.
+
+## Security compatibility repair
+
+Separate dependency commit: Next.js and matching lint configuration pinned to the officially patched 16.4.5 release; PostCSS 8.5.23, nanoid 3.3.18, source-map-js 1.2.2, and sharp 0.35.6 override the vulnerable graph. sharp 0.35.6 matches the new Next.js dependency floor. The previous custom Vitest exclusion accidentally replaced default dependency exclusions; restoring configDefaults prevents running newly shipped Next.js internal tests. The audit now reports zero vulnerabilities, all nine root test tasks pass, and all seven apps build. Owner subsequently extended visual scope to all existing product sites; final visual validation follows those edits.
