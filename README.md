@@ -1,6 +1,6 @@
 # Theorvane website
 
-A Next.js monorepo containing independently deployable public websites for **Theorvane**, **TypeMCP**, **TypeChain**, and **OpenScene**.
+A Next.js monorepo containing independently deployable public websites for **Theorvane**, **TypeMCP**, **TypeChain**, **OpenScene**, **LabFox**, **PlanGuard**, and **Proxmox MCP**.
 
 ## Apps
 
@@ -8,6 +8,9 @@ A Next.js monorepo containing independently deployable public websites for **The
 - `apps/type-mcp` — the TypeMCP product site and technical documentation at `https://typemcp.theorvane.tech`
 - `apps/type-chain` — the TypeChain product site and technical documentation at `https://typechain.theorvane.tech`
 - `apps/openscene` — the OpenScene local-first hybrid AI video-editor product site at `https://openscene.app`; current AI capabilities remain explicitly availability-scoped in the approved product direction
+- `apps/labfox` — the GitLab workflow client product site at `https://labfox.theorvane.tech`
+- `apps/planguard` — the Terraform-plan review Action product site at `https://planguard.theorvane.tech`
+- `apps/proxmox` — the local stdio Proxmox MCP product site at `https://proxmox.theorvane.tech`
 
 ## OpenScene documentation
 
