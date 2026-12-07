@@ -37,3 +37,22 @@ export function ProductScreenshot({ src, srcSet, sizes = "(max-width: 760px) 100
 		<figcaption>{caption} <ExternalLink href={sourceHref}>Source screenshot ↗</ExternalLink></figcaption>
 	</figure>;
 }
+
+export interface WorkflowStep {
+	readonly title: string;
+	readonly description: string;
+	readonly example?: string;
+	readonly evidenceHref: string;
+	readonly evidenceLabel: string;
+}
+
+export function WorkflowSteps({ steps, columns = 2 }: { readonly steps: readonly WorkflowStep[]; readonly columns?: 2 | 3 }) {
+	return <ol className={`workflow-steps workflow-steps--${columns}`}>
+		{steps.map((step, index) => <li key={step.title}><article>
+			<p className="workflow-steps__number">{String(index + 1).padStart(2, "0")}</p>
+			<h3>{step.title}</h3><p>{step.description}</p>
+			{step.example && <pre tabIndex={0} aria-label={`Example for ${step.title}`}><code>{step.example}</code></pre>}
+			<ExternalLink className="workflow-evidence" href={step.evidenceHref}>{step.evidenceLabel} ↗</ExternalLink>
+		</article></li>)}
+	</ol>;
+}

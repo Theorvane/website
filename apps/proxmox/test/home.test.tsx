@@ -10,8 +10,8 @@ describe("Proxmox MCP homepage", () => {
 	it("renders the brand promise and accessible landmarks", () => {
 		render(createElement(HomePage));
 
-		expect(screen.getByRole("heading", { name: /proxmox, behind a safety gate/i })).toBeTruthy();
-		const hero = screen.getByRole("heading", { name: /proxmox, behind a safety gate/i }).closest("section");
+		expect(screen.getByRole("heading", { name: /proxmox tools.*explicit access/i })).toBeTruthy();
+		const hero = screen.getByRole("heading", { level: 1 }).closest("section");
 		expect(hero?.id).toBe("top");
 		expect(hero?.getAttribute("data-testid")).toBe("proxmox-hero");
 		expect(screen.getByRole("main")).toBeTruthy();

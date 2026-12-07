@@ -27,7 +27,7 @@ The security repair is separate commit `85d5b23`: Next.js and matching lint conf
 
 ## Final local verification
 
-- `npm test`: 214 tests passed across root contracts and application/shared UI suites; all nine workspace tasks succeeded.
+- `npm test`: 216 tests passed across root contracts and application/shared UI suites; all nine workspace tasks succeeded.
 - `npm run lint`, `npm run typecheck`: all nine workspace tasks passed.
 - `npm run build`: all seven applications passed, with documentation routes generated.
 - `npm audit --omit=dev --audit-level=high`: zero vulnerabilities.
@@ -39,3 +39,9 @@ The security repair is separate commit `85d5b23`: Next.js and matching lint conf
 ## Review and publication
 
 Organization short description was updated after verifying active admin membership as sjungwon03. Profile PR `Theorvane/.github#15` was requested for independent review, then merged externally; this worker performed no merge. Website PR remains subject to current-head independent review and required CI. No merge or production release was initiated by this worker.
+
+## Owner-requested reference refinement
+
+The desktop/mobile Orca reference study and original implementation decisions are recorded in `docs/planning/2026-12-07-orca-reference-refinement.md`. All seven apps now prioritize concise actions and nearby product evidence, retain their identities and existing routes, and include source-backed workflow steps. The studio actual screenshots precede the system narrative; OpenScene gives the real editor a wider stage. TypeMCP 0.4.0 and TypeChain 0.2.3 examples separately passed strict public-package compilation and execution; Proxmox setup passed shell syntax verification. New tests failed before implementing workflow evidence, screenshot ordering, direct Windows download and updated primary propositions.
+
+The independent review of a2cad13a was COMMENTED, with no newly introduced blocking code findings but an unresolved TypeChain Vercel failure. Its dashboard URL is https://vercel.com/theorvane/type-chain/5BoY27BK69pahUwHZtS5J5Ns6mKP. The existing browser redirects to login and the local Vercel CLI configuration has no authenticated session; authorized Theorvane type-chain project build-log access or exported failure logs are required. No login, account switch, deployment-policy change or manual redeployment was attempted. The final head needs new CI/deployment status and an independent review; local success does not certify that remote deployment.

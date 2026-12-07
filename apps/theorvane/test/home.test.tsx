@@ -12,7 +12,7 @@ describe("Theorvane homepage", () => {
 		const hero = screen.getByRole("heading", { name: /precise tools for/i }).closest("section");
 		expect(hero?.id).toBe("top");
 		expect(hero?.getAttribute("data-testid")).toBe("theorvane-studio-hero");
-		expect(hero?.querySelector(".studio-orbit")).toBeTruthy();
+		expect(hero?.nextElementSibling?.getAttribute("aria-labelledby")).toBe("screens-title");
 		expect(screen.getByRole("main")).toBeTruthy();
 		expect(screen.getByRole("navigation", { name: /primary/i })).toBeTruthy();
 		expect(screen.getByRole("link", { name: /explore typemcp/i }).getAttribute("href")).toBe(

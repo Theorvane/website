@@ -57,18 +57,21 @@ export default function HomePage() {
 		</header>
 		<main id="main-content">
 			<section className="hero" data-testid="proxmox-hero" id="top">
-				<div className="shell hero__grid">
+				<div className="shell hero__grid hero__grid--showcase">
 					<div className="hero__copy">
 						<p className="eyebrow">Proxmox VE / local stdio / v0.1.1</p>
-						<h1>Proxmox, <em>behind a safety gate.</em></h1>
-						<p className="lede">Connect your MCP host to Proxmox inventory, configuration and lifecycle tools. Protected destructive actions require exact confirmation, TLS stays verified, and Proxmox keeps control of access.</p>
-						<div className="actions"><ExternalLink className="button primary" href={github}>Get Proxmox MCP ↗</ExternalLink><a className="button" href="#features">See how it gates</a></div>
+						<h1>Proxmox tools.<br /><em>Explicit access.</em></h1>
+						<p className="lede">Connect your MCP host to Proxmox inventory and lifecycle tools. Exact confirmation gates protected actions; Proxmox RBAC stays authoritative.</p>
+						<div className="actions"><ExternalLink className="button primary" href="https://github.com/Theorvane/proxmox-mcp/blob/v0.1.1/docs/guides/github-release-installation.md">Install v0.1.1 ↗</ExternalLink><a className="button" href="#features">See how it gates</a></div>
 						<p className="hero__meta">Local stdio · verified TLS · Proxmox RBAC</p>
 					</div>
-					<figure className="workflow-illustration"><figcaption>Connection illustration / local stdio</figcaption><ol><li>Your MCP host</li><li>Proxmox MCP · declared tools</li><li>HTTPS · Proxmox token and RBAC</li><li>Your Proxmox VE cluster</li></ol><pre tabIndex={0} aria-label="Verified release installation command"><code>{`# Verify the downloaded v0.1.1 archive
+					<figure className="workflow-illustration"><figcaption>Connection illustration / local stdio</figcaption><ol><li>Your MCP host</li><li>Proxmox MCP · declared tools</li><li>HTTPS · Proxmox token and RBAC</li><li>Your Proxmox VE cluster</li></ol><pre tabIndex={0} aria-label="Verified release installation command"><code>{`# Download both assets from the v0.1.1 release
+proxmox_release=https://github.com/Theorvane/proxmox-mcp/releases/download/v0.1.1
+curl -fLO "$proxmox_release/proxmox-mcp-0.1.1.tar.gz"
+curl -fLO "$proxmox_release/proxmox-mcp-0.1.1.tar.gz.sha256"
 shasum -a 256 -c proxmox-mcp-0.1.1.tar.gz.sha256
-# Configure the process in your MCP host
-./proxmox-mcp`}</code></pre></figure>
+tar -xzf proxmox-mcp-0.1.1.tar.gz
+# Continue with the host configuration guide below`}</code></pre><ExternalLink className="workflow-evidence" href="https://github.com/Theorvane/proxmox-mcp/blob/v0.1.1/README.md">Release assets and MCP host configuration ↗</ExternalLink></figure>
 				</div>
 			</section>
 
@@ -79,7 +82,7 @@ shasum -a 256 -c proxmox-mcp-0.1.1.tar.gz.sha256
 						<article className="feature" key={feature.number}>
 							<span className="feature__num">{feature.number}</span>
 							<h3>{feature.title}</h3>
-							<p>{feature.body}</p>
+							<p>{feature.body}</p><ExternalLink className="workflow-evidence" href="https://github.com/Theorvane/proxmox-mcp/blob/v0.1.1/docs/guides/github-release-installation.md">Released setup and boundaries ↗</ExternalLink>
 						</article>
 					))}
 				</div>

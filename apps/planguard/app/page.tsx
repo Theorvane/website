@@ -51,19 +51,20 @@ export default function HomePage() {
 		</header>
 		<main id="main-content">
 			<section className="hero" data-testid="planguard-hero" id="top">
-				<div className="shell hero__grid">
+				<div className="shell hero__grid hero__grid--showcase">
 					<div className="hero__copy">
 						<p className="eyebrow">Terraform review · GitHub Actions · v1.0.4</p>
-						<h1>Know the blast radius <em>before you apply.</em></h1>
-						<p className="lede">Review Terraform plans in your GitHub runner, with optional explanations from your own AI provider. No hosted PlanGuard service required. Deterministic policy owns the verdict; you keep the apply.</p>
-						<div className="actions"><ExternalLink className="button primary" href={github}>Get PlanGuard ↗</ExternalLink><a className="button" href="#features">See what it does</a></div>
+						<h1>Review the plan.<br /><em>Keep the apply.</em></h1>
+						<p className="lede">Review Terraform plans in your GitHub runner. Add an optional AI explanation; deterministic policy owns the verdict and your team owns apply.</p>
+						<div className="actions"><ExternalLink className="button primary" href="https://github.com/Theorvane/planguard/blob/v1.0.4/README.md#quick-start">Use the Action ↗</ExternalLink><a className="button" href="#features">See what it does</a></div>
 						<p className="hero__meta">Terraform · pull requests · your CI · your credentials</p>
 					</div>
-					<figure className="workflow-illustration"><figcaption>Workflow illustration / trusted code, separate jobs</figcaption><ol><li>Prepare a Terraform plan</li><li>Remove marked sensitive values</li><li>Explain on a fresh runner</li><li>Keep policy and apply with your team</li></ol><pre tabIndex={0} aria-label="Abbreviated Action configuration example"><code>{`# Abbreviated example; see repository for setup
+					<figure className="workflow-illustration"><figcaption>Workflow illustration / trusted code, separate jobs</figcaption><ol><li>Prepare a Terraform plan</li><li>Remove marked sensitive values</li><li>Explain on a fresh runner</li><li>Keep policy and apply with your team</li></ol><pre tabIndex={0} aria-label="Abbreviated Action configuration example"><code>{`# Explanation step on a separate fresh runner
 uses: Theorvane/planguard@v1
 with:
-  model: your-provider-model
-  plan-json-path: sanitized-plan.json`}</code></pre></figure>
+  api-key: ${"$"}{{ secrets.PLANGUARD_AI_API_KEY }}
+  model: gpt-4.1-mini
+  plan-json-path: plan-artifact/planguard-sanitized-plan.json`}</code></pre><ExternalLink className="workflow-evidence" href="https://github.com/Theorvane/planguard/blob/v1.0.4/README.md#quick-start">Full trusted two-job workflow ↗</ExternalLink></figure>
 				</div>
 			</section>
 
@@ -74,7 +75,7 @@ with:
 						<article className="feature" key={feature.number}>
 							<span className="feature__num">{feature.number}</span>
 							<h3>{feature.title}</h3>
-							<p>{feature.body}</p>
+							<p>{feature.body}</p><ExternalLink className="workflow-evidence" href="https://github.com/Theorvane/planguard/blob/v1.0.4/README.md#quick-start">Released setup and boundaries ↗</ExternalLink>
 						</article>
 					))}
 				</div>

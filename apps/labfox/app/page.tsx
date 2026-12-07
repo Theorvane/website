@@ -55,8 +55,8 @@ export default function HomePage() {
 					<div className="hero__copy">
 						<p className="eyebrow">GitLab workflow / v0.1.9</p>
 						<h1>Your GitLab, <em>in hand.</em></h1>
-						<p className="lede">LabFox brings merge requests, code review, and pipelines to a fast, native app on every platform you carry — with self-hosted instances treated as first-class, not an afterthought.</p>
-						<div className="actions"><ExternalLink className="button primary" href={github}>Get LabFox ↗</ExternalLink><a className="button" href="#features">See what it does</a></div>
+						<p className="lede">Review merge requests, discuss changes and follow pipelines in one native client. Connect GitLab.com or your own instance.</p>
+						<div className="actions"><ExternalLink className="button primary" href="https://github.com/Theorvane/LabFox/releases/download/v0.1.9/labfox-windows-x64-setup.exe">Download Windows build ↗</ExternalLink><a className="button" href="#features">See what it does</a></div>
 						<p className="hero__meta">Android · iOS · Windows · macOS · self-hosted</p>
 					</div>
 					<div className="mobile-showcase">
@@ -73,7 +73,7 @@ export default function HomePage() {
 						<article className="feature" key={feature.number}>
 							<span className="feature__num">{feature.number}</span>
 							<h3>{feature.title}</h3>
-							<p>{feature.body}</p>
+							<p>{feature.body}</p><ExternalLink className="workflow-evidence" href="https://github.com/Theorvane/LabFox/blob/89b4824ac945019fa4cfd11e08d30aeb0f5024aa/README.md">Published workflow and screenshots ↗</ExternalLink>
 						</article>
 					))}
 				</div>

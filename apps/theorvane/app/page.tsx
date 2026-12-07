@@ -1,4 +1,4 @@
-import { ExternalLink, ProductScreenshot, SkipLink } from "@theorvane/ui";
+import { ExternalLink, ProductScreenshot, SkipLink, WorkflowSteps } from "@theorvane/ui";
 
 import { ProductEditorial } from "../components/product-editorial";
 
@@ -96,31 +96,20 @@ export default function HomePage() {
 					<div className="studio-hero__copy">
 						<p className="eyebrow">Independent software studio / Seoul</p>
 						<h1>Precise tools for<br /><em>work that stays yours.</em></h1>
-						<p className="lede">From typed contracts to the next cut on your timeline. We build focused software that makes complex work clear, inspectable, and yours to control.</p>
+						<p className="lede">Developer tools, a local video editor, and infrastructure workflows. Focused software with explicit contracts and control in your hands.</p>
 						<div className="actions"><a className="button primary" href="#products">Explore products</a><ExternalLink className="button" href={github}>GitHub organization ↗</ExternalLink></div>
 					</div>
-					<div aria-hidden="true" className="studio-orbit">
-						<div className="studio-orbit__axis" />
-						<div className="studio-orbit__core"><span>T</span></div>
-						<div className="studio-orbit__node studio-orbit__node--mcp"><img alt="" src="/products/typemcp.svg" /></div>
-						<div className="studio-orbit__node studio-orbit__node--chain"><img alt="" src="/products/typechain.svg" /></div>
-						<div className="studio-orbit__node studio-orbit__node--scene"><img alt="" src="/products/openscene.svg" /></div>
-						<div className="studio-orbit__node studio-orbit__node--fox"><img alt="" src="/products/labfox.svg" /></div>
-						<div className="studio-orbit__node studio-orbit__node--guard"><img alt="" src="/products/planguard.svg" /></div>
-						<div className="studio-orbit__node studio-orbit__node--proxmox"><img alt="" src="/products/proxmox-mcp.svg" /></div>
-						<p>FIG. 01 / INDEPENDENT BY DESIGN</p>
-					</div>
-				</div>
-			</section>
-
-			<section aria-label="Theorvane studio system" className="studio-system" id="system">
-				<div className="shell">
-					<div className="section-intro"><p className="eyebrow">Studio system / 01</p><h2>Tools with clear<br /><em>boundaries.</em></h2><p>We build the narrow layer that makes an important boundary legible—then leave the application, policy, credentials, and deployment in your hands.</p></div>
-					<div className="system-rail" aria-label="Theorvane development system"><span>Declare</span><i aria-hidden="true" /><span>Verify</span><i aria-hidden="true" /><span>Integrate</span><i aria-hidden="true" /><span>Own</span></div>
 				</div>
 			</section>
 
 			<section className="studio-showcase shell" aria-labelledby="screens-title"><div><p className="eyebrow">Inside the products</p><h2 id="screens-title">Real software.<br /><em>Real work.</em></h2><p>Explore the editor and the review workflow through official public demo screens.</p></div><div className="studio-showcase__screens"><ProductScreenshot src="/screenshots/openscene-editor-800.webp" width={800} height={500} alt="OpenScene timeline editing supplied demo footage" caption="OpenScene · actual editor with supplied demo footage." sourceHref="https://github.com/Theorvane/OpenScene/blob/v0.11.0/docs/assets/screenshots/editor.jpg" /><ProductScreenshot src="/screenshots/labfox-home-420.webp" width={420} height={913} alt="LabFox home with the public GitLab project" caption="LabFox · actual app, public GitLab demo." sourceHref="https://github.com/Theorvane/LabFox/blob/89b4824ac945019fa4cfd11e08d30aeb0f5024aa/docs/images/home.png" /></div></section>
+
+			<section aria-label="Theorvane studio system" className="studio-system" id="system">
+				<div className="shell">
+					<div className="section-intro"><p className="eyebrow">Studio system / 01</p><h2>Tools with clear<br /><em>boundaries.</em></h2><p>We build the narrow layer that makes an important boundary legible—then leave the application, policy, credentials, and deployment in your hands.</p></div>
+					<WorkflowSteps columns={3} steps={[{ title: "Build typed integrations", description: "Declare MCP tools, validate the contract, then connect your application-owned runtime.", evidenceHref: "https://github.com/Theorvane/TypeMCP/blob/v0.4.0/README.md", evidenceLabel: "TypeMCP 0.4.0 guide" }, { title: "Make an edit", description: "Bring footage into a local project, refine the timeline and canvas, and export through FFmpeg.", evidenceHref: "https://github.com/Theorvane/OpenScene/releases/tag/v0.11.0", evidenceLabel: "OpenScene 0.11.0 release" }, { title: "Review infrastructure", description: "Review sanitized Terraform plans in your runner. Keep deterministic policy and apply with your team.", evidenceHref: "https://github.com/Theorvane/planguard/blob/v1.0.4/README.md", evidenceLabel: "PlanGuard 1.0.4 workflow" }]} />
+				</div>
+			</section>
 
 			<section className="products shell" id="products">
 				<div className="products__heading"><p className="eyebrow">Selected work / 02</p><h2>Choose a focused tool.</h2><p>Developer tools, creative software, and infrastructure workflows. Release labels tell you what is available today.</p></div>
