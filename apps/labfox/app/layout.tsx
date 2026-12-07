@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import "@theorvane/design-tokens/tokens.css";
+import "@theorvane/ui/showcase.css";
+import "@theorvane/ui/landing.css";
 import "./globals.css";
 
 const siteUrl = new URL("https://labfox.theorvane.tech");

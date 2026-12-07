@@ -5,7 +5,7 @@ import { defaultLocale, locales } from "../lib/docs/types";
 
 const siteUrl = "https://openscene.app";
 // Bump when published page content changes. A build timestamp would report freshness that did not happen.
-const lastModified = "2026-07-31";
+const lastModified = "2026-12-07";
 
 /** Every localized variant of a documentation route, so crawlers see one entry per language. */
 function alternates(slug?: string | undefined): { readonly languages: Record<string, string> } {

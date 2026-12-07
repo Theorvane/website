@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 
 import "@theorvane/design-tokens/tokens.css";
+import "@theorvane/ui/showcase.css";
 import "./globals.css";
+import "./landing.css";
 
 const siteUrl = new URL("https://typechain.theorvane.tech");
 const title = "TypeChain — typed LangChain tools and agents";

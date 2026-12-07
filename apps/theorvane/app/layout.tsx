@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import "@theorvane/design-tokens/tokens.css";
+import "@theorvane/ui/showcase.css";
 import "./globals.css";
 
 const siteUrl = new URL("https://theorvane.tech");
-const title = "Theorvane — precise tools for the AI-native web";
-const description = "Theorvane builds focused, verifiable developer tools for explicit contracts and inspectable systems.";
+const title = "Theorvane — independent software studio";
+const description = "Explore Theorvane developer tools, creative software, and infrastructure clients. Released projects, public source, and clear development boundaries.";
 
 export const metadata: Metadata = {
 	metadataBase: siteUrl,

@@ -3,6 +3,7 @@ import { mkdir, mkdtemp, rename, rm, writeFile } from "node:fs/promises";
 import { dirname, join, relative, resolve } from "node:path";
 
 import { documentEditions, isSafeSourcePath, sourceCommit } from "./manifest";
+import { readSnapshotDocument } from "./snapshot";
 
 export interface SyncOptions {
   readonly outputDirectory: string;
@@ -125,7 +126,5 @@ export async function syncDocuments({ outputDirectory, fetchDocument, renameDire
 }
 
 export async function fetchPinnedDocument(sourcePath: string): Promise<string> {
-  const response = await fetch(`https://raw.githubusercontent.com/Theorvane/type-chain/${sourceCommit}/${sourcePath}`, { signal: AbortSignal.timeout(15_000) });
-  if (response.status !== 200) throw new Error(`HTTP ${response.status}`);
-  return response.text();
+  return readSnapshotDocument(sourcePath);
 }

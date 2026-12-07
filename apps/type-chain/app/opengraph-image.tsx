@@ -4,12 +4,12 @@ export const alt = "TypeChain — typed tools, explicit boundaries";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-// Sampled from the repository hero art: near-black ground with a mint accent.
-const ink = "#eafaf3";
-const ground = "#000208";
-const glow = "#07281f";
-const accent = "#60d0a8";
-const muted = "#8fab9f";
+// Match the product landing palette.
+const ink = "#142d24";
+const ground = "#f3f5ed";
+const glow = "#e2eee2";
+const accent = "#086343";
+const muted = "#50675c";
 
 export default function OpenGraphImage() {
 	return new ImageResponse(

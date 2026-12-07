@@ -60,7 +60,7 @@ const install: DocPage = {
 		{ kind: "heading", text: "패키징 빌드 내려받기" },
 		{ kind: "paragraph", text: `릴리스마다 macOS · Windows · Linux용 패키징 빌드를 함께 배포합니다. 현재 버전은 ${releaseTag}입니다.` },
 		{ kind: "table", head: ["플랫폼", "빌드", "파일"], rows: releaseAssets.map((asset) => [platformLabels[asset.platform], asset.variant, `[${asset.file}](${downloadUrl(asset)})`]) },
-		{ kind: "note", tone: "info", text: "macOS 빌드는 Developer ID 인증서로 서명하고 Apple 공증을 받아 그대로 열립니다. Windows 빌드는 서명하지 않아 첫 실행에서 SmartScreen 경고가 뜨는데, **추가 정보 → 실행**을 누르면 시작됩니다. Linux 빌드도 서명하지 않으며, AppImage와 deb에서는 일반적인 방식입니다." },
+		{ kind: "note", tone: "info", text: "현재 macOS 빌드는 Developer ID로 서명되었지만 **Apple 공증은 받지 않았습니다**. macOS가 실행을 차단할 수 있으며 설치된 앱의 실행과 업데이트 설치는 검증되지 않았습니다. Windows와 Linux 빌드는 서명되지 않았습니다. 설치 전 현재 릴리스 안내를 확인하세요." },
 		{ kind: "paragraph", text: "어느 플랫폼이든 내보내기에는 FFmpeg이 필요합니다. 아래 [FFmpeg 경로 지정](#ffmpeg-경로-지정)을 참고하세요. 이 문서의 나머지는 소스에서 실행하는 방법이며, 패키징 빌드와 함께 계속 지원됩니다." },
 		{ kind: "heading", text: "사전 요구사항" },
 		{ kind: "list", items: [
