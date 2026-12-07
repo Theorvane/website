@@ -4,12 +4,12 @@ export const alt = "LabFox — the GitLab workflow client for every platform";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-// The site's own warm dark palette, echoing the amber accent on the landing page.
-const ink = "#f7f0e6";
-const ground = "#100b06";
-const glow = "#2a1608";
-const accent = "#f97316";
-const muted = "#b8a892";
+// Match the product landing palette.
+const ink = "#27241e";
+const ground = "#faf6ee";
+const glow = "#f5d8b7";
+const accent = "#a93d0b";
+const muted = "#655d51";
 
 export default function OpenGraphImage() {
 	return new ImageResponse(

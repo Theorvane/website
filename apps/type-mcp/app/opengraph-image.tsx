@@ -4,12 +4,12 @@ export const alt = "TypeMCP — decorator-first MCP, built for boundaries";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
-// Sampled from the repository hero art: near-black navy ground with an electric blue accent.
-const ink = "#eaf0ff";
-const ground = "#00010f";
-const glow = "#0b1e5c";
-const accent = "#2860f8";
-const muted = "#93a4cc";
+// Match the product landing palette.
+const ink = "#10243b";
+const ground = "#f2f6fd";
+const glow = "#e1ebff";
+const accent = "#164bc6";
+const muted = "#4d6078";
 
 export default function OpenGraphImage() {
 	return new ImageResponse(

@@ -18,3 +18,22 @@ export function ExternalLink({ children, ...props }: AnchorHTMLAttributes<HTMLAn
 export function SectionHeading({ eyebrow, title, children }: { readonly eyebrow: string; readonly title: string; readonly children?: ReactNode }) {
 	return <header><p className="eyebrow">{eyebrow}</p><h2>{title}</h2>{children}</header>;
 }
+
+export interface ProductScreenshotProps {
+	readonly src: string;
+	readonly srcSet?: string;
+	readonly sizes?: string;
+	readonly width: number;
+	readonly height: number;
+	readonly alt: string;
+	readonly caption: string;
+	readonly sourceHref: string;
+	readonly loading?: "lazy" | "eager";
+}
+
+export function ProductScreenshot({ src, srcSet, sizes = "(max-width: 760px) 100vw, 1120px", width, height, alt, caption, sourceHref, loading = "lazy" }: ProductScreenshotProps) {
+	return <figure className="product-screenshot">
+		<img src={src} srcSet={srcSet} sizes={sizes} width={width} height={height} alt={alt} loading={loading} decoding="async" />
+		<figcaption>{caption} <ExternalLink href={sourceHref}>Source screenshot ↗</ExternalLink></figcaption>
+	</figure>;
+}

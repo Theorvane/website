@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import "@theorvane/design-tokens/tokens.css";
+import "@theorvane/ui/showcase.css";
 import "./globals.css";
+import "./landing.css";
 
 const siteUrl = new URL("https://openscene.app");
 const title = "OpenScene — the local-first video editor that edits with you";

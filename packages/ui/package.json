@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "exports": { ".": "./src/index.tsx" },
+  "exports": { ".": "./src/index.tsx", "./showcase.css": "./src/showcase.css", "./landing.css": "./src/landing.css" },
   "scripts": { "lint": "eslint src test", "typecheck": "tsc --noEmit", "test": "vitest run" },
   "peerDependencies": { "react": "^19.0.0" },
   "devDependencies": { "@testing-library/react": "^16.3.0", "@types/react": "^19.0.0", "jsdom": "^28.1.0", "vitest": "^4.1.0" }

@@ -33,11 +33,11 @@ describe("Proxmox MCP homepage", () => {
 	it("documents the gated design and every safety boundary", () => {
 		render(createElement(HomePage));
 
-		expect(screen.getByRole("heading", { name: /mutations stay behind a gate/i })).toBeTruthy();
+		expect(screen.getByRole("heading", { name: /destructive actions need exact targets/i })).toBeTruthy();
 		expect(screen.getByRole("heading", { name: /read and write, cleanly separated/i })).toBeTruthy();
 
 		const boundaries = screen.getByRole("list", { name: /safety boundaries/i });
-		for (const name of ["Read operations", "Gated mutations", "Dry-run first", "Audit log"]) {
+		for (const name of ["Read operations", "Protected actions", "TLS stays verified", "Proxmox owns access"]) {
 			expect(within(boundaries).getByText(name)).toBeTruthy();
 		}
 	});

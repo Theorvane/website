@@ -15,7 +15,7 @@ describe("TypeChain homepage", () => {
     expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.tech/");
   });
 
-  it("delivers the approved dark Ownership Surface instead of an appended generic panel", () => {
+  it("renders the product-specific ownership surface with its official mark", () => {
     render(createElement(HomePage));
 
     expect(screen.getByTestId("typechain-ownership-surface")).toBeTruthy();

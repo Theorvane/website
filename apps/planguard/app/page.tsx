@@ -59,11 +59,11 @@ export default function HomePage() {
 						<div className="actions"><ExternalLink className="button primary" href={github}>Get PlanGuard ↗</ExternalLink><a className="button" href="#features">See what it does</a></div>
 						<p className="hero__meta">Terraform · pull requests · your CI · your credentials</p>
 					</div>
-					<div aria-hidden="true" className="hero__panel">
-						<div className="hero__panel-bar"><span /><span /><span /></div>
-						<div className="hero__mr"><p className="hero__mr-label">Terraform plan · #128</p><h2>Illustrative plan summary</h2><div className="hero__mr-meta"><span className="pill pill--risk">High risk</span><span className="pill pill--review">Review required</span><span>prod / networking</span></div></div>
-						<div className="hero__plan"><span className="count count--change">~ 4 to change</span><span className="dot dot--run" /><span className="count count--destroy">- 2 to destroy</span><span className="dot dot--ok" /><span className="count">+ 1 to add</span></div>
-					</div>
+					<figure className="workflow-illustration"><figcaption>Workflow illustration / trusted code, separate jobs</figcaption><ol><li>Prepare a Terraform plan</li><li>Remove marked sensitive values</li><li>Explain on a fresh runner</li><li>Keep policy and apply with your team</li></ol><pre tabIndex={0} aria-label="Abbreviated Action configuration example"><code>{`# Abbreviated example; see repository for setup
+uses: Theorvane/planguard@v1
+with:
+  model: your-provider-model
+  plan-json-path: sanitized-plan.json`}</code></pre></figure>
 				</div>
 			</section>
 

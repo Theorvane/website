@@ -1,4 +1,4 @@
-import { ExternalLink, SkipLink } from "@theorvane/ui";
+import { ExternalLink, ProductScreenshot, SkipLink } from "@theorvane/ui";
 
 import { ProductEditorial } from "../components/product-editorial";
 
@@ -119,6 +119,8 @@ export default function HomePage() {
 					<div className="system-rail" aria-label="Theorvane development system"><span>Declare</span><i aria-hidden="true" /><span>Verify</span><i aria-hidden="true" /><span>Integrate</span><i aria-hidden="true" /><span>Own</span></div>
 				</div>
 			</section>
+
+			<section className="studio-showcase shell" aria-labelledby="screens-title"><div><p className="eyebrow">Inside the products</p><h2 id="screens-title">Real software.<br /><em>Real work.</em></h2><p>Explore the editor and the review workflow through official public demo screens.</p></div><div className="studio-showcase__screens"><ProductScreenshot src="/screenshots/openscene-editor-800.webp" width={800} height={500} alt="OpenScene timeline editing supplied demo footage" caption="OpenScene · actual editor with supplied demo footage." sourceHref="https://github.com/Theorvane/OpenScene/blob/v0.11.0/docs/assets/screenshots/editor.jpg" /><ProductScreenshot src="/screenshots/labfox-home-420.webp" width={420} height={913} alt="LabFox home with the public GitLab project" caption="LabFox · actual app, public GitLab demo." sourceHref="https://github.com/Theorvane/LabFox/blob/89b4824ac945019fa4cfd11e08d30aeb0f5024aa/docs/images/home.png" /></div></section>
 
 			<section className="products shell" id="products">
 				<div className="products__heading"><p className="eyebrow">Selected work / 02</p><h2>Choose a focused tool.</h2><p>Developer tools, creative software, and infrastructure workflows. Release labels tell you what is available today.</p></div>

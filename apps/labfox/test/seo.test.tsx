@@ -33,7 +33,7 @@ describe("LabFox technical SEO", () => {
 		expect(robots().rules).toMatchObject({ userAgent: "*", allow: "/" });
 		expect(robots().sitemap).toBe("https://labfox.theorvane.tech/sitemap.xml");
 		expect(robots().host).toBe("https://labfox.theorvane.tech");
-		expect(sitemap()).toEqual([{ url: "https://labfox.theorvane.tech/", lastModified: "2026-08-28", changeFrequency: "monthly", priority: 1 }]);
+		expect(sitemap()).toEqual([{ url: "https://labfox.theorvane.tech/", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 1 }]);
 	});
 
 	it("renders SoftwareApplication JSON-LD naming Theorvane as publisher", () => {

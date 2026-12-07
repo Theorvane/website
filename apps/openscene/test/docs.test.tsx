@@ -66,6 +66,8 @@ describe("OpenScene documentation routes", () => {
 		expect(metadata.alternates?.languages).toMatchObject({ en: "/docs/install", ko: "/docs/ko/install", "x-default": "/docs/install" });
 		expect(metadata.openGraph?.url).toBe("https://openscene.app/docs/ko/install");
 		expect((metadata.openGraph as { locale?: string } | undefined)?.locale).toBe("ko_KR");
+		expect(metadata.title).toMatch(/이전 버전/);
+		expect(metadata.description).toMatch(/현재.*기능.*설명.*아닙니다/);
 	});
 
 	it("renders TechArticle and breadcrumb JSON-LD for a page", async () => {

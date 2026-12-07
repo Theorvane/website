@@ -11,6 +11,10 @@ const siteUrl = "https://openscene.app";
 
 type RouteParams = { readonly slug?: string[] };
 
+function historicalSummary(locale: Locale, summary: string): string {
+	return `${locale === "ko" ? "이전 버전 문서이며 현재 릴리스의 기능 설명이 아닙니다." : "Historical guide; this does not describe the current release feature set."} ${summary}`;
+}
+
 /** Resolves a documentation URL into a locale and optional page slug, rejecting anything else. */
 function resolveRoute(segments: readonly string[]): { readonly locale: Locale; readonly slug?: string | undefined } | null {
 	const [first, second, ...rest] = segments;
@@ -34,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<RouteParams
 	const { locale, slug } = route;
 	const text = strings(locale);
 	const page = slug ? findPage(locale, slug) : undefined;
-	const title = page ? `${page.title} — ${text.indexTitle}` : text.indexTitle;
-	const description = page?.summary ?? text.indexSummary;
+	const title = `${locale === "ko" ? "이전 버전" : "Historical guide"} — ${page ? `${page.title} — ${text.indexTitle}` : text.indexTitle}`;
+	const description = historicalSummary(locale, page?.summary ?? text.indexSummary);
 	const path = docHref(locale, slug);
 
 	return {
@@ -66,8 +70,8 @@ function schemaFor(locale: Locale, slug?: string | undefined) {
 			{
 				"@type": "TechArticle",
 				"@id": `${url}#article`,
-				headline: page?.title ?? text.indexTitle,
-				description: page?.summary ?? text.indexSummary,
+				headline: `${locale === "ko" ? "이전 버전" : "Historical guide"} — ${page?.title ?? text.indexTitle}`,
+				description: historicalSummary(locale, page?.summary ?? text.indexSummary),
 				url,
 				inLanguage: locale,
 				isPartOf: { "@id": `${siteUrl}/#website` },

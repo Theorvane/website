@@ -45,7 +45,7 @@ describe("OpenScene technical SEO", () => {
 
 	it("lists the home page and every localized documentation route in the sitemap", () => {
 		const entries = sitemap();
-		expect(entries[0]).toEqual({ url: "https://openscene.app/", lastModified: "2026-07-31", changeFrequency: "monthly", priority: 1 });
+		expect(entries[0]).toEqual({ url: "https://openscene.app/", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 1 });
 		expect(entries).toHaveLength(1 + 2 * (docSlugs.length + 1));
 		for (const entry of entries) expect(entry.url.startsWith("https://openscene.app/")).toBe(true);
 

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 const siteUrl = "https://labfox.theorvane.tech";
 // Bump when published page content changes. A build timestamp would report freshness that did not happen.
-const lastModified = "2026-08-28";
+const lastModified = "2026-12-07";
 
 export default function sitemap(): MetadataRoute.Sitemap {
 	return [{ url: `${siteUrl}/`, lastModified, changeFrequency: "monthly", priority: 1 }];

@@ -1,31 +1,40 @@
-# Issue #193 — Public portfolio refresh
+# Issue #193 — Public portfolio and seven-site refresh
 
 - Base: `origin/dev` at `f12521eee4a04e8444b6163c420051124db8d30b`.
-- Scope: public repository audit, studio redesign, current product summaries and organization profile coordination.
-- Non-goals: private project disclosure, application runtime features, deployment or merge.
-- Acceptance: evidence-backed public status, preserved routes and hosts, responsive and accessible rendering, applicable repository checks and latest-head independent review.
-- TDD: focused portfolio and release-asset regression failures recorded before implementation below.
+- Branch: `feature/193-portfolio-refresh`; PR targets `dev`.
+- Owner-approved scope: audit the public portfolio, refresh all seven existing studio/product landings, preserve hosts/docs/functionality, and coordinate organization content.
+- Non-goals: private project disclosure, new application runtime features, visibility changes, merge or production release.
 
-Observed red: portfolio test failed because OpenGranter was absent; current-release test failed with expected 0.11.0, received 0.3.0. Both executed through Vitest before production edits.
+## Evidence and implementation
 
-## Verification
+The paginated organization inventory and public repository/release audit are in `docs/portfolio-audit-2026-12-07.md`. Public release boundaries are explicit, including TypeMCP 0.4.0, OpenScene 0.11.0, PlanGuard 1.0.4, LabFox 0.1.9, Proxmox MCP 0.1.1 and the public TypeChain npm package 0.2.3. Development projects are separated from released products.
 
-- Studio: 19 tests; OpenScene: 48 tests; PlanGuard: 8 tests; TypeMCP: 54 tests passed.
-- Production builds passed for all four changed applications, including OpenScene bilingual routes and TypeMCP pinned docs.
-- Repository lint and typecheck passed for all nine workspaces; `git diff --check` passed.
-- Orca browser: 1440px desktop, 820px tablet and 375px mobile have matching viewport/document widths and no horizontal overflow. Images loaded; one main and one h1; all links have accessible names. axe-core WCAG A/AA/2.1 AA returned zero violations at 820px and 375px. Static artwork has no running animation; reduced-motion CSS remains available. Background browser focus limitations prevent claiming a complete native keyboard focus-style check.
-- Root `npm test` and `npm run build` are blocked by the existing TypeChain pinned documentation fetch returning HTTP 404. No nonpublic document has been fetched or republished to work around this.
-- Required production dependency audit failed on the existing lockfile: one critical, three high and one moderate advisory groups (Next.js, sharp, nanoid, source-map-js, PostCSS). No dependency manifest or lockfile change is bundled into the editorial refresh.
-- Organization short description was updated after verifying active admin membership as `sjungwon03`. Profile README PR: `Theorvane/.github#15`, latest-head review requested from `sjungwon03-ai`.
+All seven apps have deliberate responsive landing/navigation updates. Shared screenshot/layout primitives are neutral; each product retains its mark and palette. Actual OpenScene and LabFox public screenshots were inspected, optimized without cropping and attributed with retained notices. Other tools use labeled code/workflow illustrations where no suitable actual screenshot exists. Source and reuse details are in `docs/portfolio-media-2026-12-07.md`.
 
-## Remaining gates
+The unavailable original public TypeChain documentation source was replaced with thirteen already-public production articles, after checking for an official public relocation. MIT attribution is retained. Every article preserves rendered text, heading anchors and link destinations; checksums fail closed and normal builds require no source-network access. No nonpublic document was fetched or republished. The source identity, permission and update procedure are in `apps/type-chain/docs-snapshot/README.md`.
 
-Root documentation-source availability and dependency remediation require follow-up before this website PR is ready to merge. Both PRs require a formal independent latest-head review. No merge or production publication was performed.
+The security repair is separate commit `85d5b23`: Next.js and matching lint configuration 16.4.5, PostCSS 8.5.23, nanoid 3.3.18, source-map-js 1.2.2 and sharp 0.35.6. The latter matches the new Next.js dependency floor. Restoring Vitest default exclusions prevents executing dependency-internal tests.
 
-## Documentation-source repair
+## Red–green evidence
 
-Coordinator approved a public-only archive after relocation research. Public npm metadata still names the unavailable original repository; existing production articles return HTTP 200. The public package artifact contains the Theorvane MIT permission notice, retained with the archive. Thirteen public articles were captured without credentials, and every rendered article text digest matches the original public page. Red: the offline source test failed with Network is unavailable before implementation. Green: local snapshot serving, tamper/traversal rejection, and all-article text equivalence pass; TypeChain tests pass. No nonpublic source was fetched.
+- Portfolio regression failed because OpenGranter was absent before production changes.
+- Release-asset regression expected 0.11.0 and received 0.3.0 before correcting downloads.
+- Offline documentation test failed with Network is unavailable before archive serving.
+- Screenshot component test failed because ProductScreenshot was undefined before implementation.
+- Historical-document metadata test failed on the previous Korean title before adding explicit historical labels.
+- Mobile browser axe found an unfocusable horizontally scrolling Proxmox command; adding keyboard focus and a visible outline resolved it.
 
-## Security compatibility repair
+## Final local verification
 
-Separate dependency commit: Next.js and matching lint configuration pinned to the officially patched 16.4.5 release; PostCSS 8.5.23, nanoid 3.3.18, source-map-js 1.2.2, and sharp 0.35.6 override the vulnerable graph. sharp 0.35.6 matches the new Next.js dependency floor. The previous custom Vitest exclusion accidentally replaced default dependency exclusions; restoring configDefaults prevents running newly shipped Next.js internal tests. The audit now reports zero vulnerabilities, all nine root test tasks pass, and all seven apps build. Owner subsequently extended visual scope to all existing product sites; final visual validation follows those edits.
+- `npm test`: 214 tests passed across root contracts and application/shared UI suites; all nine workspace tasks succeeded.
+- `npm run lint`, `npm run typecheck`: all nine workspace tasks passed.
+- `npm run build`: all seven applications passed, with documentation routes generated.
+- `npm audit --omit=dev --audit-level=high`: zero vulnerabilities.
+- `git diff --check`: passed.
+- Production-server route audit: 121 routes/assets returned 200, including 77 HTML pages and 70 documentation routes; every HTML canonical matched its existing host/path.
+- Orca browser: all seven landings checked at 1440×1000 and 375×812. No horizontal overflow, unnamed links, missing images, running animations or duplicate h1/main landmarks. All fourteen WCAG A/AA/2.1 AA axe runs returned zero violations after the command-focus fix.
+- Representative desktop/mobile/detail captures and an interactive review gallery are saved as local chat artifacts. Background browser focus limitations prevent claiming a complete native keyboard focus-style certification; the actual automated checks and keyboard-focusable code paths are documented instead.
+
+## Review and publication
+
+Organization short description was updated after verifying active admin membership as sjungwon03. Profile PR `Theorvane/.github#15` was requested for independent review, then merged externally; this worker performed no merge. Website PR remains subject to current-head independent review and required CI. No merge or production release was initiated by this worker.

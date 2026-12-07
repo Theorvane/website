@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import "@theorvane/design-tokens/tokens.css";
+import "@theorvane/ui/showcase.css";
 import "./globals.css";
+import "./landing.css";
 
 const siteUrl = new URL("https://typemcp.theorvane.tech");
 const title = "TypeMCP — strict TypeScript MCP runtime";

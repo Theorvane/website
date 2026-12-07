@@ -1,0 +1,11 @@
+.product-screenshot { min-width: 0; margin: 0; }
+.product-screenshot > img { display: block; width: 100%; height: auto; border: 1px solid var(--showcase-line, #ffffff2b); border-radius: 12px; }
+.product-screenshot figcaption { margin-top: 1rem; font-size: .75rem; line-height: 1.65; color: var(--showcase-muted, inherit); }
+.product-screenshot figcaption a { display: inline; text-underline-offset: 3px; }
+.workflow-illustration { margin: 0; min-width: 0; border: 1px solid var(--line, #ffffff2b); border-radius: 18px; padding: clamp(1.25rem, 3vw, 2.5rem); }
+.workflow-illustration figcaption { margin-bottom: 1.5rem; font: 600 .7rem var(--font-mono); letter-spacing: .08em; text-transform: uppercase; }
+.workflow-illustration ol { display: grid; gap: .8rem; margin: 0; padding: 0; list-style-position: inside; }
+.workflow-illustration li { padding: 1rem; border: 1px solid var(--line, #ffffff2b); border-radius: 8px; font-size: .9rem; }
+.workflow-illustration pre { margin: 1.5rem 0 0; max-width: 100%; overflow: auto; font-size: .75rem; line-height: 1.7; }
+.product-screenshot img, .workflow-illustration { scroll-margin-top: 2rem; }
+@media (prefers-reduced-motion: reduce) { .product-screenshot *, .workflow-illustration * { animation: none; transition: none; } }

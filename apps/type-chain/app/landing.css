@@ -1,0 +1,26 @@
+/* Emerald composition notebook, scoped away from the archived documentation. */
+body:has(.product-surface--typechain) { --bg:#f3f5ed; --ink:#142d24; --muted:#50675c; --line:#cbd7cd; --blue:#086343; --mint:#ddecdf; --code:#123729; background:var(--bg); color:var(--ink); }
+body:has(.product-surface--typechain) > header { min-height:82px; }
+body:has(.product-surface--typechain) .logo { letter-spacing:-.06em; }
+body:has(.product-surface--typechain) a:focus-visible { outline:3px solid #086343; outline-offset:4px; }
+.product-surface--typechain { padding-bottom:5rem; background:linear-gradient(110deg,#f3f5ed 55%,#e2eee2); }
+.product-surface--typechain .hero { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:5rem; min-height:690px; align-items:center; padding-block:6rem; }
+.product-surface--typechain h1 { font-size:clamp(3.7rem,7vw,7rem); line-height:.97; letter-spacing:-.07em; }
+.product-surface--typechain h1 em { color:#086343; }
+.product-surface--typechain .hero pre { min-width:0; margin:0; padding:2.5rem 2rem; background:#123729; color:#e3ffe9; border:1px solid #2c5943; box-shadow:18px 18px 0 #d3e2d3; border-radius:4px; }
+.product-surface--typechain .hero pre:focus-visible { outline:3px solid #086343; outline-offset:5px; }
+.product-surface--typechain .button { display:inline-flex; align-items:center; min-height:46px; border-radius:4px; font-size:.85rem; }
+.product-surface--typechain .evidence-panel { background:#e1ece1; border:1px solid var(--line); border-radius:4px; box-shadow:none; padding:2.5rem; margin:1rem auto 5rem; }
+.product-surface--typechain .evidence-panel h2 { font-size:clamp(2.3rem,4vw,4rem); }
+.product-surface--typechain .evidence-panel aside { background:#123729; box-shadow:none; border-radius:4px; }
+.product-surface--typechain .capabilities { grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; }
+.product-surface--typechain .capabilities article { padding:1.5rem; }
+.product-surface--typechain .capabilities h2 { margin-top:2rem; font-size:1.6rem; }
+.product-surface--typechain .capabilities p { color:var(--muted); line-height:1.7; font-size:.95rem; }
+.product-surface--typechain .architecture { padding-block:5rem; }
+.product-surface--typechain .architecture h2, .product-surface--typechain .start h2 { font-size:clamp(2.5rem,4.5vw,4.7rem); margin:1rem 0 2rem; }
+.product-surface--typechain .architecture li { line-height:1.7; flex-wrap:wrap; }
+.product-surface--typechain .start { border-top:1px solid var(--line); padding-top:4rem; }
+body:has(.product-surface--typechain) .site-footer { background:#e3eade; padding-bottom:2rem; }
+@media(max-width:900px) { .product-surface--typechain .hero { gap:2rem; }.product-surface--typechain .hero h1 { font-size:4rem; }.product-surface--typechain .capabilities { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:700px) { body:has(.product-surface--typechain) > header { flex-wrap:wrap; gap:1rem; }body:has(.product-surface--typechain) > header nav { width:100%; flex-wrap:wrap; gap:.3rem .8rem; font-size:.8rem; }.product-surface--typechain .hero { grid-template-columns:minmax(0,1fr); min-height:0; padding-block:4rem; gap:3rem; }.product-surface--typechain .hero h1 { font-size:clamp(2.6rem,11.5vw,4.2rem); }.product-surface--typechain .hero pre { max-width:100%; padding:1.25rem; box-shadow:8px 8px 0 #d3e2d3; }.product-surface--typechain .evidence-panel { padding:1.5rem; }.product-surface--typechain .capabilities { grid-template-columns:1fr; }.product-surface--typechain .capabilities article { border-left:0; border-top:1px solid var(--line); } }

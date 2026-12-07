@@ -1,4 +1,4 @@
-import { ExternalLink, SkipLink } from "@theorvane/ui";
+import { ExternalLink, ProductScreenshot, SkipLink } from "@theorvane/ui";
 
 import { assetsFor, downloadUrl, releaseNotesUrl, releasesUrl, releaseTag, releaseVersion } from "../lib/releases";
 
@@ -65,11 +65,7 @@ export default function HomePage() {
 					<p className="lede">OpenScene brings an editing assistant, a precise timeline, and a connected canvas to the same project. Edit your footage, review proposed changes, and export through FFmpeg. Your media stays on your machine; connected-model requests may send authorized context, frames, and transcripts to your chosen provider.</p>
 					<div className="actions"><a className="button primary" href="#download">Download for desktop</a><ExternalLink className="button" href={repositoryUrl}>View source on GitHub ↗</ExternalLink><a className="button" href="/docs">Read the docs</a></div>
 				</div>
-				<section className="terminal" aria-label="Run OpenScene from source">
-					<p>RUN FROM SOURCE</p>
-					<ol data-testid="run-from-source">{runFromSource.map((line) => <li key={line}><code>{line}</code></li>)}</ol>
-					<span>Node 22+ · FFmpeg for export · or download a build below</span>
-				</section>
+				<div className="hero__media"><ProductScreenshot src="/screenshots/openscene-editor-1600.webp" srcSet="/screenshots/openscene-editor-800.webp 800w, /screenshots/openscene-editor-1600.webp 1600w" width={1600} height={1000} alt="OpenScene editor with a project tree, video preview, imported demo footage and a multi-clip timeline" caption="Actual development-build UI with supplied demo footage. Release builds can differ; OpenScene did not generate this video." sourceHref="https://github.com/Theorvane/OpenScene/blob/v0.11.0/docs/assets/screenshots/editor.jpg" loading="eager" sizes="(max-width: 900px) 100vw, 62vw" /><details className="source-details"><summary>Run from source instead</summary><ol data-testid="run-from-source">{runFromSource.map((line) => <li key={line}><code>{line}</code></li>)}</ol><p>Node 22+ · initialize submodules · FFmpeg for export</p></details></div>
 			</section>
 
 			<section className="downloads shell" id="download" aria-label="Download OpenScene">
@@ -90,7 +86,7 @@ export default function HomePage() {
 				<p className="note"><ExternalLink href={releaseNotesUrl}>Release notes for {releaseTag} ↗</ExternalLink> · <ExternalLink href={releasesUrl}>All releases ↗</ExternalLink></p>
 			</section>
 
-			<section className="evidence-panel shell" aria-label="Agent approval request"><div><p className="eyebrow">Agent approval request</p><h2>Edit locally.<br /><em>Direct the work.</em></h2><p>A write action asks for consent; read-only timeline inspection remains immediate.</p></div><aside><img src="/logo.svg" alt="OpenScene" width="64" height="64" /><dl><div><dt>Request</dt><dd>Trim opening clip to 00:00:12.4</dd></div><div><dt>Impact</dt><dd>3.6 seconds of room tone</dd></div><div><dt>Status</dt><dd>Awaiting your approval</dd></div></dl></aside></section>
+			<section className="evidence-panel shell" aria-label="Agent approval request"><div><p className="eyebrow">Agent approval request</p><h2>Edit locally.<br /><em>Direct the work.</em></h2><p>A write action asks for consent; read-only timeline inspection remains immediate.</p></div><div><img src="/logo.svg" alt="OpenScene" width="48" height="48" /><ProductScreenshot src="/screenshots/openscene-canvas-1600.webp" srcSet="/screenshots/openscene-canvas-800.webp 800w, /screenshots/openscene-canvas-1600.webp 1600w" width={1600} height={1000} alt="OpenScene canvas showing connected source clips and processing nodes for the demo edit" caption="Actual development-build canvas with a demo project. Release builds can differ." sourceHref="https://github.com/Theorvane/OpenScene/blob/v0.11.0/docs/assets/screenshots/canvas.jpg" /></div></section>
 			<section className="features shell" id="capabilities" aria-label="OpenScene capabilities">
 				{capabilities.map(([number, verb, title, description]) => <article key={verb}><b>{number}</b><h2><span>{verb}</span> {title}</h2><p>{description}</p></article>)}
 			</section>

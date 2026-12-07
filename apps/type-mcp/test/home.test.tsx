@@ -15,7 +15,7 @@ describe("TypeMCP homepage", () => {
 		expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.tech/");
 	});
 
-	it("delivers the approved dark Contract Surface instead of an appended generic panel", () => {
+	it("renders the product-specific contract surface with its official mark", () => {
 		render(createElement(HomePage));
 
 		expect(screen.getByTestId("typemcp-contract-surface")).toBeTruthy();
