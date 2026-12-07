@@ -21,3 +21,7 @@ Observed red: portfolio test failed because OpenGranter was absent; current-rele
 ## Remaining gates
 
 Root documentation-source availability and dependency remediation require follow-up before this website PR is ready to merge. Both PRs require a formal independent latest-head review. No merge or production publication was performed.
+
+## Documentation-source repair
+
+Coordinator approved a public-only archive after relocation research. Public npm metadata still names the unavailable original repository; existing production articles return HTTP 200. The public package artifact contains the Theorvane MIT permission notice, retained with the archive. Thirteen public articles were captured without credentials, and every rendered article text digest matches the original public page. Red: the offline source test failed with Network is unavailable before implementation. Green: local snapshot serving, tamper/traversal rejection, and all-article text equivalence pass; TypeChain tests pass. No nonpublic source was fetched.

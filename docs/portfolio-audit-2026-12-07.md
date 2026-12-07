@@ -22,7 +22,7 @@ The public inventory contains eleven repositories, with no forks or archives. De
 | [website](https://github.com/Theorvane/website) | dev / main | No GitHub releases; this audit bases changes on dev `f12521eee4a04e8444b6163c420051124db8d30b` | Public Next.js studio and product sites. Production changes require a reviewed dev-to-main promotion. |
 | [.github](https://github.com/Theorvane/.github) | dev / main | No GitHub releases; profile changes target dev | Organization profile and community files. GitHub displays the default-branch profile; release/main promotion remains separate where required. |
 
-The already-public TypeChain website and published package description remain available. This audit introduces no new source-repository or capability claims for it.
+The already-public TypeChain website remains available. Public npm metadata and the MIT-licensed `@theorvane/type-chain@0.2.3` artifact establish the current package version and application-owned runtime boundary without accessing nonpublic source. Its thirteen public 0.1.1 documentation pages were preserved from the canonical production site after finding no official public replacement for the unavailable original source URL. See `apps/type-chain/docs-snapshot/README.md` for provenance, permission, content-equivalence verification and the deliberate update procedure.
 
 ## Documentation checked
 

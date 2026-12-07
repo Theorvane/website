@@ -116,5 +116,5 @@ export function MarkdownArticle({ document }: { document: RepositoryDocument }) 
     pre: ({ children }) => <div className="code-scroll"><pre>{children}</pre></div>,
     table: ({ children }) => <div className="table-scroll"><table>{children}</table></div>,
     img: ({ src, alt }) => <img src={imageHref(typeof src === "string" ? src : "", document)} alt={alt ?? ""} loading="lazy" decoding="async" />,
-  }}>{document.markdown.replace(/^#\s+.*$/m, "")}</ReactMarkdown><p className="source-link"><a href={document.sourceUrl} target="_blank" rel="noopener noreferrer">View source at {sourceCommit.slice(0, 12)} <span className="sr-only">(opens in a new tab)</span></a></p></article>;
+  }}>{document.markdown.replace(/^#\s+.*$/m, "")}</ReactMarkdown><p className="source-link"><a href={document.sourceUrl} target="_blank" rel="noopener noreferrer">View public archive · original source {sourceCommit.slice(0, 12)} <span className="sr-only">(opens in a new tab)</span></a></p></article>;
 }

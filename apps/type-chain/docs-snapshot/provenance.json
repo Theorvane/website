@@ -1,0 +1,111 @@
+{
+  "capturedOn": "2026-12-07",
+  "originalSourceCommit": "90152f97834dacfe7211786bc98227185950e2e0",
+  "license": "MIT",
+  "documents": [
+    {
+      "route": "/docs/getting-started",
+      "sourcePath": "docs/guides/getting-started.md",
+      "url": "https://typechain.theorvane.tech/docs/getting-started",
+      "htmlSha256": "04a842868a55e52227ad5292e4dcc1e6d05f8ecf51da302d6e4382d386e80ff6",
+      "renderedTextSha256": "fd2032ec0b70fcc134cd9d3a7e44c53762477cc7414869a74de2ec005230086d",
+      "sha256": "a5b5eb9cf22d3cdd402df77e895c44b556dc66cda8b287fa769d77e044ce45d8"
+    },
+    {
+      "route": "/docs/core-concepts",
+      "sourcePath": "docs/guides/core-concepts.md",
+      "url": "https://typechain.theorvane.tech/docs/core-concepts",
+      "htmlSha256": "152d3efb5a3a8a48f3b50b8028edc6e180dd14449e73602d6d169e333efd142c",
+      "renderedTextSha256": "8309b296c8df6b306e859d3b363146804ecd5c72ae2569743056c74b875a79c3",
+      "sha256": "78b21f106a221a6efbe591fc5e887d5a6a5455265ceb892ed62fcba45de15f17"
+    },
+    {
+      "route": "/docs/build/petstore-typechain-foundation",
+      "sourcePath": "docs/guides/petstore-typechain-foundation.md",
+      "url": "https://typechain.theorvane.tech/docs/build/petstore-typechain-foundation",
+      "htmlSha256": "9e36f992402c6cf89f515a017f54a979aca00b4f0ccbdf37ec0a5b2b6cbb926e",
+      "renderedTextSha256": "9951f9ba4bef384dad540b02e837f13a10847ca99f1eb39e06eee3e6bebb09a7",
+      "sha256": "49d3f55a79631ea045bd0b5ceaf6a6e4286af145f1e540986d45d7c4c972e7dc"
+    },
+    {
+      "route": "/docs/build/petstore-policy-and-composition",
+      "sourcePath": "docs/guides/petstore-policy-and-composition.md",
+      "url": "https://typechain.theorvane.tech/docs/build/petstore-policy-and-composition",
+      "htmlSha256": "e2bbdfcf0ae9b35e40fac086abd227fd1e3fd9ff8b9092cd3d2c1fcbb00fd1d1",
+      "renderedTextSha256": "6a9018fa68c0fb106c231268b25b2128c78491feb6e6ffc5dfd3611e552a6907",
+      "sha256": "7dd474f070a78009bdae3f6ccf68a782dab1e7d1c63ee58c221d0c64e133a086"
+    },
+    {
+      "route": "/docs/petstore-walkthrough",
+      "sourcePath": "docs/guides/petstore-walkthrough.md",
+      "url": "https://typechain.theorvane.tech/docs/petstore-walkthrough",
+      "htmlSha256": "d87ebdb811187518f4d5c6fa6c6173f4b0fee85578ca211c34daa7572c76e3ab",
+      "renderedTextSha256": "8ec269520b88aeb9ff71ff07c6762f582f630a7e884c05e762df0a49f849d34e",
+      "sha256": "9b6908a4e6036de53b88b9c919fa4e16a3e73b3ec5b4ee2ae455f9a0423a58ba"
+    },
+    {
+      "route": "/docs/guides/tools-and-definitions",
+      "sourcePath": "docs/guides/tools-and-definitions.md",
+      "url": "https://typechain.theorvane.tech/docs/guides/tools-and-definitions",
+      "htmlSha256": "eb5eeed5ac61fd9433b30c98a7c9fc966cbe930835e69d7fdd46072fbbf95148",
+      "renderedTextSha256": "71f64e1c17f48eb3d20a771068cfda0ea95785711a591a5b7172c95e5f6b5706",
+      "sha256": "060a6380a5e7f697bcd780d03ea23f8c1725923b3e945b7af873eddb8c793158"
+    },
+    {
+      "route": "/docs/guides/policy",
+      "sourcePath": "docs/guides/policy.md",
+      "url": "https://typechain.theorvane.tech/docs/guides/policy",
+      "htmlSha256": "e97e08858f30276ebb004ceb5b50d42f1a1d4a1d5830a8bf0e7c853b9f674739",
+      "renderedTextSha256": "af7eb2d4c94ea17d154ed1c5a4f8eef3b67fb11eb5adb3ca1144cef36c6ac59b",
+      "sha256": "e34927904c2674901632e79fedf37afc163cda87c221c871ce830546e83812b9"
+    },
+    {
+      "route": "/docs/guides/langchain-integration",
+      "sourcePath": "docs/guides/langchain-integration.md",
+      "url": "https://typechain.theorvane.tech/docs/guides/langchain-integration",
+      "htmlSha256": "987b04f15e747a9e128cf62b39993bbf655502607657372cbb74280b12bbdd05",
+      "renderedTextSha256": "fbcd8a065c2af6cea2eca6da4cba1f55803c2d92760e9abfb3276220efa09bc7",
+      "sha256": "6e1e95460366ec9193f7bacb35598f7369179d9798d1eb254f11d239c1982fb0"
+    },
+    {
+      "route": "/docs/guides/agent-builder",
+      "sourcePath": "docs/guides/agent-builder.md",
+      "url": "https://typechain.theorvane.tech/docs/guides/agent-builder",
+      "htmlSha256": "d5fc8ec3f6b5a573a0a745276da5d1106389d8562df04ff3a90cf2881b94b801",
+      "renderedTextSha256": "522e3945a4c23295191d17d5e35bb7af276f88935f56ba2301dca951e9f9454a",
+      "sha256": "f884f0bfeb1152da66c2e4a531d9bb0cbd75686d92887eafa6073b7874a77a68"
+    },
+    {
+      "route": "/docs/guides/typemcp-bridge",
+      "sourcePath": "docs/guides/typemcp-bridge.md",
+      "url": "https://typechain.theorvane.tech/docs/guides/typemcp-bridge",
+      "htmlSha256": "74bb9e180c635ec5de6cd2612b26eea44a8fcab494a4d233f623037c28aa8f0c",
+      "renderedTextSha256": "39397959df005d6d8f072569bf2b18f333858288dba9e6668a7179ae4d74fe15",
+      "sha256": "5fc95ab09dca199d8b848fb35ec0219953ae687b44748c8fcd11a13b0dd34ea3"
+    },
+    {
+      "route": "/docs/guides/composition-selection",
+      "sourcePath": "docs/guides/composition-selection.md",
+      "url": "https://typechain.theorvane.tech/docs/guides/composition-selection",
+      "htmlSha256": "9d3e9be257b37dc1a0549488911f1ac55917060f4b3aecdd84c178f0e920d1b5",
+      "renderedTextSha256": "a7476696d242c6b7fdc555b8997a073c1363799944dfe45439e95d406e8c0f98",
+      "sha256": "cd1a295e2fbbd0f271a156a2c574c5e51a36e485517ae48fa6c5ce13f33d5b81"
+    },
+    {
+      "route": "/docs/api/decorator-api",
+      "sourcePath": "docs/api/decorator-api.md",
+      "url": "https://typechain.theorvane.tech/docs/api/decorator-api",
+      "htmlSha256": "aed6263bebfdd3a50aa499049160bfb374226e8b9a29c3a562ce0faa1e2f0b79",
+      "renderedTextSha256": "eb18b771d7e11ab32f70b59b5d70fa61dd97cb0990b74de32d91b050d8db9ef7",
+      "sha256": "d2ab0edd1689df5303e995076bcb9cf1ba75aeeaf37c73e815333dec16f5eafb"
+    },
+    {
+      "route": "/docs/architecture",
+      "sourcePath": "docs/architecture.md",
+      "url": "https://typechain.theorvane.tech/docs/architecture",
+      "htmlSha256": "475049a97025383c6cba0b9d30d4c60bd7fd9fd799beea44ccbd78d552136ec4",
+      "renderedTextSha256": "1e551902e03e18af1be37197bb9dae1909fc60fd44b3c469ffff9c6d6bca969d",
+      "sha256": "f520138bc4313416d30299a9bfac0ff618f4fdf61d82b48bcfed15a9d9171fe5"
+    }
+  ]
+}

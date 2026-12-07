@@ -32,7 +32,7 @@ The homepage describes released `@theorvane/type-mcp@0.4.0`; the local portal re
 
 ## TypeChain documentation
 
-The TypeChain portal is published at `https://typechain.theorvane.tech/docs`. It renders a manifest-approved subset of `Theorvane/type-chain/docs/` from a full immutable source commit and verifies cache integrity before rendering. After intentionally advancing the canonical TypeChain `main` source commit in `apps/type-chain/lib/docs/manifest.ts`, refresh the local cache with:
+The TypeChain portal is published at `https://typechain.theorvane.tech/docs`. It preserves thirteen already-public 0.1.1 documentation articles in a reviewed local archive because the original public source URL is unavailable. The homepage describes the public npm package 0.2.3. Provenance, MIT reuse permission, source hashes, rendered-text checks and deliberate update instructions are in [`apps/type-chain/docs-snapshot/README.md`](apps/type-chain/docs-snapshot/README.md). Normal builds never fetch a nonpublic source. Populate the integrity-checked local cache with:
 
 ```bash
 npm run sync:docs --workspace=@theorvane/type-chain-site

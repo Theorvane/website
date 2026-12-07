@@ -36,7 +36,7 @@ describe("TypeChain homepage", () => {
   it("presents the published package and the application-owned runtime boundary", () => {
     render(createElement(HomePage));
     expect(screen.getByRole("heading", { name: /typed tools\.\s*explicit boundaries/i })).toBeTruthy();
-    expect(screen.getByText("@theorvane/type-chain@0.1.1")).toBeTruthy();
+    expect(screen.getByText("@theorvane/type-chain@0.2.3")).toBeTruthy();
     expect(screen.getAllByRole("link", { name: /documentation/i }).some((link) => link.getAttribute("href") === "/docs")).toBe(true);
   });
   it("renders factual source-code and website JSON-LD", () => {

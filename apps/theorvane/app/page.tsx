@@ -28,7 +28,7 @@ const products = [
 		icon: "/products/typechain.svg",
 		iconAlt: "TypeChain official product mark",
 		name: "TypeChain",
-		status: "Public product documentation",
+		status: "Public npm package / v0.2.3",
 		number: "02",
 		signal: "Typed tools",
 	},
