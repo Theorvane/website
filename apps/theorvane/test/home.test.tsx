@@ -18,7 +18,7 @@ describe("Theorvane homepage", () => {
 		expect(screen.getByRole("link", { name: /explore typemcp/i }).getAttribute("href")).toBe(
 			"https://typemcp.theorvane.tech/",
 		);
-		expect(screen.getByText(/metadata declarations and immutable reads/i)).toBeTruthy();
+		expect(screen.getByText(/compile to the MCP SDK/i)).toBeTruthy();
 		expect(screen.queryByText(/building mcp servers with framework-neutral runtime contracts/i)).toBeNull();
 		expect(screen.getAllByRole("link", { name: /github organization/i })[0]?.getAttribute("href")).toBe(
 			"https://github.com/Theorvane",
@@ -79,7 +79,7 @@ describe("Theorvane homepage", () => {
 			"https://openscene.app/",
 		);
 		expect(screen.getByText(/local-first, open-source video editor/i)).toBeTruthy();
-		expect(screen.getByText(/no cloud uploads, accounts, or analytics/i)).toBeTruthy();
+		expect(screen.getByText(/connected models may receive authorized project context/i)).toBeTruthy();
 	});
 
 	it("features the expanded product lineup with dedicated site destinations", () => {

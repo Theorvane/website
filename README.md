@@ -18,7 +18,7 @@ The OpenScene usage documentation is published at `https://openscene.app/docs` i
 - Screenshots live in `apps/openscene/public/docs/` and are declared with fixed dimensions in `lib/docs/types.ts` so the browser reserves layout before they load.
 - Every page publishes a canonical URL, `hreflang` alternates for both locales, and `TechArticle` plus `BreadcrumbList` JSON-LD. The sitemap lists each localized route with its alternates.
 
-Claims in this documentation must match OpenScene's actual build. Pre-release limits — no packaged installer, no auto-update, Sora reference images unsupported — are stated rather than omitted.
+Claims in this documentation must match OpenScene's actual build. The homepage offers verified OpenScene 0.11.0 assets and current editing-only scope. Legacy bilingual usage pages are explicitly marked as historical and link to the current versioned source documentation; they must not be used as evidence of current capabilities.
 
 ## TypeMCP documentation
 
@@ -28,7 +28,7 @@ The TypeMCP documentation portal is published at `https://typemcp.theorvane.tech
 npm run sync:docs --workspace=@theorvane/type-mcp-site
 ```
 
-The portal distinguishes the installed `type-mcp@0.1.0` package—decorator declarations and immutable metadata reads—from repository-development documentation. Updating the pinned commit requires review of the manifest, generated documentation, and the published-package boundary.
+The homepage describes released `@theorvane/type-mcp@0.4.0`; the local portal remains an explicitly pinned 0.2.2 documentation snapshot and links to current upstream documentation. Updating the pinned commit requires review of the manifest, generated documentation, and the published-package boundary.
 
 ## TypeChain documentation
 
@@ -52,3 +52,7 @@ npm run build
 ```
 
 See [`docs/superpowers/specs/2026-07-22-theorvane-and-type-mcp-websites-design.md`](docs/superpowers/specs/2026-07-22-theorvane-and-type-mcp-websites-design.md), [`docs/superpowers/specs/2026-07-22-typemcp-documentation-portal-design.md`](docs/superpowers/specs/2026-07-22-typemcp-documentation-portal-design.md), and [`docs/superpowers/specs/2026-07-23-openscene-product-site-design.md`](docs/superpowers/specs/2026-07-23-openscene-product-site-design.md) for the approved scope.
+
+## Portfolio maintenance
+
+The studio portfolio is checked against public repository and release evidence, with development projects separated from released tools. See [the December 2026 audit](docs/portfolio-audit-2026-12-07.md) and [refresh scope](docs/planning/2026-12-07-portfolio-refresh.md). Preserve versioned documentation boundaries and verify asset filenames before updating download links.

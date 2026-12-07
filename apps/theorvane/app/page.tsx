@@ -13,7 +13,8 @@ const proxmoxMcp = "https://proxmox.theorvane.tech/";
 
 const products = [
 	{
-		description: "A decorator-first TypeScript toolkit for MCP metadata declarations and immutable reads.",
+		description: "Decorator-first MCP declarations for strict TypeScript. Validate definitions, compile to the MCP SDK, and connect stdio, Streamable HTTP, or LangChain tools. Hosting and authorization stay yours.",
+		status: "Released / v0.4.0",
 		href: typeMcp,
 		icon: "/products/typemcp.svg",
 		iconAlt: "TypeMCP official product mark",
@@ -27,11 +28,13 @@ const products = [
 		icon: "/products/typechain.svg",
 		iconAlt: "TypeChain official product mark",
 		name: "TypeChain",
+		status: "Public product documentation",
 		number: "02",
 		signal: "Typed tools",
 	},
 	{
-		description: "A local-first, open-source video editor for recording, editing, and exporting footage on your device. No cloud uploads, accounts, or analytics.",
+		description: "A local-first, open-source video editor with an editing assistant, timeline, connected canvas, and FFmpeg export. Media is stored on your device; connected models may receive authorized project context.",
+		status: "Released / v0.11.0",
 		href: openScene,
 		icon: "/products/openscene.svg",
 		iconAlt: "OpenScene official product mark",
@@ -45,11 +48,13 @@ const products = [
 		icon: "/products/labfox.svg",
 		iconAlt: "LabFox official product mark",
 		name: "LabFox",
+		status: "Released / v0.1.9 · Windows downloads",
 		number: "04",
 		signal: "GitLab client",
 	},
 	{
-		description: "An AI-assisted review platform for Terraform pull requests. It surfaces the real risk in an infrastructure change before it merges, and leaves the apply in your hands.",
+		description: "Terraform-plan review in GitHub Actions, with optional bring-your-own AI explanation. Deterministic policy owns the verdict. Your team owns apply. No hosted service required.",
+		status: "Released / v1.0.4",
 		href: planGuard,
 		icon: "/products/planguard.svg",
 		iconAlt: "PlanGuard official product mark",
@@ -58,7 +63,8 @@ const products = [
 		signal: "Infra review",
 	},
 	{
-		description: "A safety-gated TypeMCP server for the Proxmox VE API. It exposes virtualization operations behind explicit, auditable boundaries instead of raw access.",
+		description: "A safety-gated local stdio MCP server for Proxmox VE. Install a checksum-verified release archive; Proxmox RBAC stays authoritative. No npm package or HTTP endpoint.",
+		status: "Released / v0.1.1",
 		href: proxmoxMcp,
 		icon: "/products/proxmox-mcp.svg",
 		iconAlt: "Proxmox MCP official product mark",
@@ -71,7 +77,7 @@ const products = [
 const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
-		{ "@type": "Organization", "@id": `${siteUrl}#organization`, name: "Theorvane", url: siteUrl, description: "Independent software studio building focused, verifiable developer tools.", sameAs: [github] },
+		{ "@type": "Organization", "@id": `${siteUrl}#organization`, name: "Theorvane", url: siteUrl, description: "Independent software studio building developer tools, creative software, and infrastructure clients with explicit boundaries.", sameAs: [github] },
 		{ "@type": "WebSite", "@id": `${siteUrl}#website`, name: "Theorvane", url: siteUrl, publisher: { "@id": `${siteUrl}#organization` } },
 	],
 };
@@ -81,16 +87,16 @@ export default function HomePage() {
 		<SkipLink />
 		<script data-testid="organization-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 		<header className="site-header shell">
-			<a className="wordmark" href="#top">THEORVANE<span>®</span></a>
-			<nav aria-label="Primary"><a href="#products">Products</a><a href="#system">System</a><a href="#principles">Principles</a><ExternalLink href={github}>GitHub ↗</ExternalLink></nav>
+			<a className="wordmark" href="#top">THEORVANE<span> / </span>STUDIO</a>
+			<nav aria-label="Primary"><a href="#products">Products</a><a href="#development">In development</a><a href="#principles">Principles</a><ExternalLink href={github}>GitHub ↗</ExternalLink></nav>
 		</header>
 		<main id="main-content">
 			<section className="studio-hero" data-testid="theorvane-studio-hero" id="top">
 				<div className="shell studio-hero__grid">
 					<div className="studio-hero__copy">
-						<p className="eyebrow">Independent software studio · Seoul / internet</p>
-						<h1>Precise tools for<br /><em>the AI-native web.</em></h1>
-						<p className="lede">A focused collection of developer products for explicit contracts, inspectable systems, and work that lasts.</p>
+						<p className="eyebrow">Independent software studio / Seoul</p>
+						<h1>Precise tools for<br /><em>work that stays yours.</em></h1>
+						<p className="lede">From typed contracts to the next cut on your timeline. We build focused software that makes complex work clear, inspectable, and yours to control.</p>
 						<div className="actions"><a className="button primary" href="#products">Explore products</a><ExternalLink className="button" href={github}>GitHub organization ↗</ExternalLink></div>
 					</div>
 					<div aria-hidden="true" className="studio-orbit">
@@ -102,7 +108,7 @@ export default function HomePage() {
 						<div className="studio-orbit__node studio-orbit__node--fox"><img alt="" src="/products/labfox.svg" /></div>
 						<div className="studio-orbit__node studio-orbit__node--guard"><img alt="" src="/products/planguard.svg" /></div>
 						<div className="studio-orbit__node studio-orbit__node--proxmox"><img alt="" src="/products/proxmox-mcp.svg" /></div>
-						<p>THE SYSTEM STAYS YOURS</p>
+						<p>FIG. 01 / INDEPENDENT BY DESIGN</p>
 					</div>
 				</div>
 			</section>
@@ -115,8 +121,17 @@ export default function HomePage() {
 			</section>
 
 			<section className="products shell" id="products">
-				<div className="products__heading"><p className="eyebrow">Product index / 02</p><h2>Choose a focused tool.</h2><p>Six products. Six concrete boundaries. No platform-shaped abstraction around them.</p></div>
+				<div className="products__heading"><p className="eyebrow">Selected work / 02</p><h2>Choose a focused tool.</h2><p>Developer tools, creative software, and infrastructure workflows. Release labels tell you what is available today.</p></div>
 				<ProductEditorial products={products} />
+			</section>
+
+			<section className="development shell" id="development" aria-labelledby="development-title">
+				<div className="products__heading"><p className="eyebrow">On the workbench / 03</p><h2 id="development-title">Built in the open.<br /><em>Still taking shape.</em></h2><p>Source you can inspect today. These projects have no published GitHub release; development progress is not a production-readiness promise.</p></div>
+				<div className="development-grid">
+					<article><p className="eyebrow">In development / LLM infrastructure</p><h3>OpenGranter</h3><p>An access-control gateway for approved models and providers, with policy, usage accounting, and audit evidence. Tested source modules; operational release gates remain.</p><ExternalLink href="https://github.com/Theorvane/OpenGranter">Inspect OpenGranter ↗</ExternalLink></article>
+					<article><p className="eyebrow">In development / Storage infrastructure</p><h3>TrueNavo</h3><p>An unofficial TrueNAS dashboard and scoped management client. WebUI coverage is partial; management-write tests use synthetic transports, not a real appliance.</p><ExternalLink href="https://github.com/Theorvane/TrueNavo">Inspect TrueNavo ↗</ExternalLink></article>
+				</div>
+				<div className="supporting"><h3>More ways in.</h3><ExternalLink href="https://github.com/Theorvane/type-mcp-api-agent-skill/releases/tag/v0.2.6">API-to-TypeMCP skill / v0.2.6 ↗</ExternalLink><ExternalLink href="https://github.com/Theorvane/examples">Runnable examples ↗</ExternalLink><ExternalLink href="https://github.com/Theorvane/website">Website source ↗</ExternalLink></div>
 			</section>
 
 			<section className="principles shell" id="principles">
@@ -126,6 +141,6 @@ export default function HomePage() {
 
 			<section className="studio-close"><div className="shell studio-close__grid"><p className="eyebrow">Theorvane / Open by default</p><h2>Explore the products.<br /><em>Keep the system yours.</em></h2><div><a className="button primary" href="#products">Explore products</a><p>TypeScript-first · Protocol-aware · Open-source</p></div></div></section>
 		</main>
-		<footer className="studio-footer"><div className="shell studio-footer__grid"><div><a className="wordmark" href="#top">THEORVANE<span>®</span></a><p>Independent software studio building small, durable developer products.</p></div><nav aria-label="Theorvane footer"><div><strong>Products</strong><ExternalLink href={typeMcp}>TypeMCP ↗</ExternalLink><ExternalLink href={typeChain}>TypeChain ↗</ExternalLink><ExternalLink href={openScene}>OpenScene ↗</ExternalLink><ExternalLink href={labFox}>LabFox ↗</ExternalLink><ExternalLink href={planGuard}>PlanGuard ↗</ExternalLink><ExternalLink href={proxmoxMcp}>Proxmox MCP ↗</ExternalLink></div><div><strong>Studio</strong><a href="#principles">Principles</a><ExternalLink href={github}>GitHub ↗</ExternalLink></div></nav></div><div className="shell studio-footer__legal"><span>© {new Date().getFullYear()} Theorvane.</span><span>Built with intent.</span></div></footer>
+		<footer className="studio-footer"><div className="shell studio-footer__grid"><div><a className="wordmark" href="#top">THEORVANE<span> / </span>STUDIO</a><p>Developer tools. Creative software. Infrastructure with clear boundaries.</p></div><nav aria-label="Theorvane footer"><div><strong>Products</strong><ExternalLink href={typeMcp}>TypeMCP ↗</ExternalLink><ExternalLink href={typeChain}>TypeChain ↗</ExternalLink><ExternalLink href={openScene}>OpenScene ↗</ExternalLink><ExternalLink href={labFox}>LabFox ↗</ExternalLink><ExternalLink href={planGuard}>PlanGuard ↗</ExternalLink><ExternalLink href={proxmoxMcp}>Proxmox MCP ↗</ExternalLink></div><div><strong>Studio</strong><a href="#principles">Principles</a><ExternalLink href={github}>GitHub ↗</ExternalLink></div></nav></div><div className="shell studio-footer__legal"><span>© {new Date().getFullYear()} Theorvane.</span><span>Built with intent.</span></div></footer>
 	</>;
 }

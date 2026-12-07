@@ -60,13 +60,13 @@ describe("OpenScene homepage", () => {
 		const { container } = render(createElement(HomePage));
 
 		expect(container.textContent).not.toMatch(/no installer yet|no packaged (build|installer)/i);
-		expect(container.textContent).toMatch(/signed with a Developer ID certificate and notarized/i);
+		expect(container.textContent).toMatch(/signed with a Developer ID certificate but are not notarized/i);
 	});
 
 	it("names the capabilities the application actually ships", () => {
 		render(createElement(HomePage));
 
-		for (const capability of ["Edit", "Delegate", "Watch", "Generate", "Connect", "Keep"]) {
+		for (const capability of ["Edit", "Delegate", "Watch", "Review", "Connect", "Keep"]) {
 			expect(screen.getAllByRole("heading", { name: new RegExp(capability, "i") }).length).toBeGreaterThan(0);
 		}
 	});
@@ -77,7 +77,7 @@ describe("OpenScene homepage", () => {
 		const agentSection = screen.getByRole("region", { name: /what the agent can do/i });
 		expect(agentSection.textContent).toContain("addClipToTimeline");
 		expect(agentSection.textContent).toContain("watchProjectVideo");
-		expect(agentSection.textContent).toContain("importGeneratedResult");
+		expect(agentSection.textContent).toContain("AutoClip");
 		expect(screen.getByText(/asks for approval/i)).toBeTruthy();
 	});
 
@@ -85,7 +85,7 @@ describe("OpenScene homepage", () => {
 		render(createElement(HomePage));
 
 		const providers = screen.getByRole("region", { name: /providers/i });
-		expect(providers.textContent).toMatch(/models\.dev/i);
+		expect(providers.textContent).toMatch(/supported connected provider/i);
 		expect(providers.textContent).toMatch(/ollama/i);
 		expect(providers.textContent).toMatch(/no account/i);
 	});

@@ -23,6 +23,8 @@ describe("OpenScene documentation routes", () => {
 		const main = within(screen.getByRole("main"));
 		expect(main.getByRole("heading", { level: 1, name: "OpenScene documentation" })).toBeDefined();
 		expect(main.getByRole("link", { name: "Install and run" }).getAttribute("href")).toBe("/docs/install");
+		expect(main.getByRole("complementary", { name: "Historical documentation notice" })).toBeTruthy();
+		expect(main.getByRole("link", { name: /read current versioned documentation/i }).getAttribute("href")).toContain("/v0.11.0/docs");
 	});
 
 	it("renders the English data and privacy ad disclosure", async () => {

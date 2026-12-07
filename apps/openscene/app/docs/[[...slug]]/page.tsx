@@ -119,6 +119,10 @@ export default async function DocsPage({ params }: { params: Promise<RouteParams
 
 	return (
 		<DocShell locale={locale} slug={slug}>
+			<aside className="doc-index__note" aria-label={locale === "ko" ? "이전 버전 문서 안내" : "Historical documentation notice"}>
+				<p>{locale === "ko" ? "이 페이지는 이전 버전의 사용 안내입니다. 현재 OpenScene 0.11.0은 타임라인·캔버스 편집과 자막·쇼츠·FFmpeg 내보내기를 지원합니다. 영상 생성, 음성 합성 및 모바일 앱은 현재 범위에 포함되지 않습니다. macOS 빌드는 서명되었지만 Apple 공증은 받지 않았습니다. 아래의 이전 기능 설명과 화면은 현재 버전을 나타내지 않습니다." : "This is a historical usage guide. Current OpenScene 0.11.0 focuses on timeline and canvas editing, captions, shorts and FFmpeg export. Source-video generation, voice synthesis and mobile apps are outside the active scope. macOS builds are signed but not notarized. The older feature descriptions and screenshots below do not describe the current release."}</p>
+				<a href="https://github.com/Theorvane/OpenScene/tree/v0.11.0/docs">{locale === "ko" ? "현재 버전 문서 보기 →" : "Read current versioned documentation →"}</a>
+			</aside>
 			<script data-testid="openscene-docs-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaFor(locale, slug)) }} />
 			{page ? (
 				<article className="doc-article">

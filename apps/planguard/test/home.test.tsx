@@ -33,7 +33,7 @@ describe("PlanGuard homepage", () => {
 	it("documents the review loop and every risk signal it checks", () => {
 		render(createElement(HomePage));
 
-		expect(screen.getByRole("heading", { name: /the real risk, surfaced per PR/i })).toBeTruthy();
+		expect(screen.getByRole("heading", { name: /terraform review in your runner/i })).toBeTruthy();
 		expect(screen.getByRole("heading", { name: /you keep the apply/i })).toBeTruthy();
 
 		const checks = screen.getByRole("list", { name: /risk signals/i });

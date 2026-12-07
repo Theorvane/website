@@ -38,10 +38,10 @@ describe("TypeMCP homepage", () => {
 		expect(screen.getByRole("heading", { name: /decorator-first mcp/i })).toBeTruthy();
 		expect(
 			screen.getAllByText((_, element) =>
-				element?.tagName === "P" && element.textContent?.includes("Published @theorvane/type-mcp@0.2.2") === true,
+				element?.tagName === "P" && element.textContent?.includes("Published @theorvane/type-mcp@0.4.0") === true,
 			),
 		).toHaveLength(2);
-		expect(screen.getAllByText(/validated runtime/i)).toHaveLength(2);
+		expect(screen.getByText(/MCP SDK v2 serving/i)).toBeTruthy();
 		expect(screen.getAllByText(/Streamable HTTP/i)).toHaveLength(3);
 		expect(screen.getByText(/LangChain tools/i)).toBeTruthy();
 		expect(screen.getAllByText(/LangGraph/i).length).toBeGreaterThan(0);

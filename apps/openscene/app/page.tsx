@@ -6,17 +6,16 @@ const siteUrl = "https://openscene.app/";
 const repositoryUrl = "https://github.com/Theorvane/openscene";
 const readmeUrl = "https://github.com/Theorvane/openscene#readme";
 const theorvaneUrl = "https://theorvane.tech/";
-const modelsDevUrl = "https://models.dev";
 const ollamaUrl = "https://ollama.com";
 
-const runFromSource = ["git clone https://github.com/Theorvane/openscene.git", "cd openscene && npm install", "npm run dev"] as const;
+const runFromSource = ["git clone --recurse-submodules https://github.com/Theorvane/OpenScene.git", "cd OpenScene && npm ci", "npm run dev"] as const;
 
 const capabilities = [
 	["01", "Edit", "A real timeline", "Video and audio tracks, trim, split, move, duplicate, keyframes, transitions, per-track mix, undo and redo — then an H.264/AAC MP4 through the FFmpeg already on your machine."],
 	["02", "Delegate", "An agent at the controls", "The chat panel beside the timeline calls the same operations the interface does. Describe the cut; it reads the project, places the clip, and reports what it changed."],
 	["03", "Watch", "It can see the footage", "Ask about a clip and frames are sampled and handed to the model as images with timestamps, so the answer comes from what is on screen rather than from the file name."],
-	["04", "Generate", "Voice and video, in place", "Generation studios sit in the same workspace. A finished job imports into the open project as an asset, ready to drop on the timeline."],
-	["05", "Connect", "Your models, your keys", "Around 150 providers and several thousand models, or nothing but a local engine. Connect what you want; the rest stays out of the picker."],
+	["04", "Connect", "A canvas for the same edit", "Join sources and processing blocks, trim, mix audio, change speed, and apply the workflow to the timeline in the same project."],
+	["05", "Review", "Shorts from your footage", "Transcript-grounded AutoClip can create editable child edits and MP4 exports. Results depend on source evidence and the selected model; automatic subject tracking is not included."],
 	["06", "Keep", "Projects are just folders", "You pick the folder. Media, chat history, and generated results are written inside it, and removing a project from the list never deletes the folder you chose."],
 ] as const;
 
@@ -24,24 +23,23 @@ const agentTools = [
 	["Read the timeline and asset metadata", "getProjectTimeline"],
 	["Watch footage as sampled frames", "watchProjectVideo"],
 	["Place, trim, and restyle clips", "addClipToTimeline · trimTimelineClip · updateClipEffects"],
-	["Generate speech or video and follow the job", "createSpeechJob · createVideoJob · getJobStatus"],
-	["Import a finished generation into the project", "importGeneratedResult"],
+	["Review transcript-grounded shorts", "AutoClip · editable child edits"],
 	["Start a local export", "exportProjectVideo"],
 ] as const;
 
 const faq = [
 	["Does it cost anything?", "OpenScene is free and MIT licensed. Model providers bill you directly if you connect one; the project never sits between you and them."],
 	["Do I need an AI subscription?", "No. The agent runs against a local Ollama model with no account, no key, and no network call. Cloud providers are there if you prefer them."],
-	["Which providers can I use?", "Anything in the generated models.dev catalog that speaks the OpenAI or Anthropic wire format, plus Google Gemini natively. For OpenAI you can use an API key or a ChatGPT sign-in."],
+	["Which providers can I use?", "Connect a supported provider, configure a local Ollama model, or use a supported installed Claude Code or Codex CLI runtime. Available tools and charges depend on the connection. Antigravity and OpenCode CLI connections remain unavailable."],
 	["Where does my footage go?", "Into the project folder you chose, and nowhere else. A provider only ever receives what you ask the agent to send it."],
 	["Do I need FFmpeg?", "Yes, for export. OpenScene drives the FFmpeg on your machine rather than bundling its own, and refuses to start an export it cannot complete."],
-	["Is there an installer?", `Yes, from ${releaseVersion}. macOS, Windows, and Linux builds are published on every release, and running from source stays supported. The macOS builds are signed with a Developer ID certificate and notarized; the Windows and Linux builds are unsigned, so Windows SmartScreen warns on first run.`],
+	["Is there an installer?", `Yes. Release ${releaseVersion} includes macOS, Windows, and Linux builds. macOS builds are signed with a Developer ID certificate but are not notarized by Apple, and macOS may block opening. Windows and Linux builds are unsigned. Read the release notes for platform limits; installed-app opening and update installation remain unverified.`],
 	["How do updates reach me?", "The application checks for a published release and asks before it updates. Nothing is downloaded or replaced without your answer, and a build you run from source updates when you pull and rebuild."],
 ] as const;
 
 /** Platform order follows the desktop share the project sees, not alphabetical order. */
 const downloads = [
-	{ platform: "macos" as const, label: "macOS", note: "Signed and notarized" },
+	{ platform: "macos" as const, label: "macOS", note: "Developer ID signed, not notarized; macOS may block opening" },
 	{ platform: "windows" as const, label: "Windows", note: "Unsigned — SmartScreen warns on first run" },
 	{ platform: "linux" as const, label: "Linux", note: "Unsigned, as AppImage and deb normally are" },
 ];
@@ -49,7 +47,7 @@ const downloads = [
 const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
-		{ "@type": "SoftwareApplication", "@id": `${siteUrl}#application`, name: "OpenScene", url: siteUrl, applicationCategory: "VideoApplication", operatingSystem: "macOS, Windows, Linux", description: "A local-first desktop video editor with an AI agent that operates the timeline, plus voice and video generation and local FFmpeg export.", isAccessibleForFree: true, license: "https://opensource.org/licenses/MIT", codeRepository: repositoryUrl, softwareVersion: releaseVersion, downloadUrl: `${siteUrl}#download`, softwareRequirements: "FFmpeg on the host machine for export; Node.js 22 or newer to run from source", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, author: { "@id": "https://theorvane.tech/#organization" } },
+		{ "@type": "SoftwareApplication", "@id": `${siteUrl}#application`, name: "OpenScene", url: siteUrl, applicationCategory: "VideoApplication", operatingSystem: "macOS, Windows, Linux", description: "A local-first desktop video editor with an editing assistant, timeline, connected canvas, transcript-grounded shorts and FFmpeg export.", isAccessibleForFree: true, license: "https://opensource.org/licenses/MIT", codeRepository: repositoryUrl, softwareVersion: releaseVersion, downloadUrl: `${siteUrl}#download`, softwareRequirements: "FFmpeg on the host machine for export; Node.js 22 or newer to run from source", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, author: { "@id": "https://theorvane.tech/#organization" } },
 		{ "@type": "WebSite", "@id": `${siteUrl}#website`, name: "OpenScene", url: siteUrl, inLanguage: "en", publisher: { "@id": "https://theorvane.tech/#organization" } },
 		{ "@type": "FAQPage", "@id": `${siteUrl}#faq`, mainEntity: faq.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
 	],
@@ -64,7 +62,7 @@ export default function HomePage() {
 				<div>
 					<p className="eyebrow">Open source · MIT · Local-first</p>
 					<h1>The video editor<br /><em>that edits with you.</em></h1>
-					<p className="lede">OpenScene is a desktop editor with an agent at the controls. It reads your timeline, cuts clips, generates voice and video, and exports through your own FFmpeg. Your media stays on your machine, and you decide which model providers it may talk to — including none.</p>
+					<p className="lede">OpenScene brings an editing assistant, a precise timeline, and a connected canvas to the same project. Edit your footage, review proposed changes, and export through FFmpeg. Your media stays on your machine; connected-model requests may send authorized context, frames, and transcripts to your chosen provider.</p>
 					<div className="actions"><a className="button primary" href="#download">Download for desktop</a><ExternalLink className="button" href={repositoryUrl}>View source on GitHub ↗</ExternalLink><a className="button" href="/docs">Read the docs</a></div>
 				</div>
 				<section className="terminal" aria-label="Run OpenScene from source">
@@ -108,14 +106,14 @@ export default function HomePage() {
 			<section className="providers shell" id="providers" aria-label="Model providers">
 				<div>
 					<p className="eyebrow">Bring your own everything</p>
-					<h2>Around 150 providers. Or none.</h2>
-					<p className="lede">The registry is generated from a snapshot of the <ExternalLink href={modelsDevUrl}>models.dev</ExternalLink> catalog, so the picker lists what exists rather than a hand-kept shortlist. Only providers you have connected show their models.</p>
+					<h2>Your editing model.<br />Your connection.</h2>
+					<p className="lede">Use a supported connected provider, a configured local model, or an installed CLI runtime. Choose in Settings; available tools depend on the selected connection.</p>
 				</div>
 				<dl className="provider-grid">
 					<div><dt>Local</dt><dd><ExternalLink href={ollamaUrl}>Ollama</ExternalLink> runs on your machine with no account, no key, and no network call.</dd></div>
 					<div><dt>API key</dt><dd>Connect a provider in Settings. Keys are written to main-process safe storage and never reach the interface.</dd></div>
-					<div><dt>ChatGPT sign-in</dt><dd>OpenAI accepts either an API key or a ChatGPT sign-in, for the model set that backend serves.</dd></div>
-					<div><dt>Generation</dt><dd>ElevenLabs and OpenAI for speech, Google Veo and OpenAI Sora for video. Providers without a real adapter stay honestly unavailable.</dd></div>
+					<div><dt>Installed CLI</dt><dd>Supported Claude Code and Codex CLI connections use the editor approval flow. Antigravity and OpenCode remain unavailable.</dd></div>
+					<div><dt>Editing scope</dt><dd>OpenScene edits supplied footage. Source-video generation, voice synthesis, production boards and mobile apps are outside the active scope.</dd></div>
 				</dl>
 			</section>
 
@@ -123,7 +121,7 @@ export default function HomePage() {
 				<p className="eyebrow">A boundary you can read in the source</p>
 				<h2>Your footage is not the product.</h2>
 				<p>No account, no telemetry, no analytics, and no crash reporting. The app reaches a provider <strong>only when you ask it to</strong>, using a provider you connected yourself.</p>
-				<p>The interface talks to the system through one narrow typed bridge. Filesystem paths, FFmpeg arguments, API keys, and OAuth tokens stay behind it — a reference image you pick for video generation crosses as bytes, never as a path.</p>
+				<p>Projects, media, transcripts and exports are stored locally. Authorized connected-model requests may send project context, sampled frames and transcripts to the chosen provider. Local storage does not make every model request local.</p>
 				<ExternalLink href={repositoryUrl}>Inspect the source ↗</ExternalLink>
 			</section>
 
