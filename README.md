@@ -54,6 +54,8 @@ npm test
 npm run build
 ```
 
+Build the monorepo from its root with `npm run build`, or a single app with `npm run build --workspace=@theorvane/type-chain-site`. The TypeChain and TypeMCP npm `prebuild` steps materialize their documentation before Next.js runs. Do not bypass those steps with a direct `next build`. Turbo caches both `.next` and `.generated-docs`: the generated documents are deployment inputs referenced by Next.js file traces, so a cache hit must restore both directories. `test/build-cache.test.mjs` verifies restoration from an empty output directory using a real local Turbo cache.
+
 See [`docs/superpowers/specs/2026-07-22-theorvane-and-type-mcp-websites-design.md`](docs/superpowers/specs/2026-07-22-theorvane-and-type-mcp-websites-design.md), [`docs/superpowers/specs/2026-07-22-typemcp-documentation-portal-design.md`](docs/superpowers/specs/2026-07-22-typemcp-documentation-portal-design.md), and [`docs/superpowers/specs/2026-07-23-openscene-product-site-design.md`](docs/superpowers/specs/2026-07-23-openscene-product-site-design.md) for the approved scope.
 
 ## Portfolio maintenance

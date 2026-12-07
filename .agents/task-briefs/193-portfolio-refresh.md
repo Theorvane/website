@@ -27,7 +27,7 @@ The security repair is separate commit `85d5b23`: Next.js and matching lint conf
 
 ## Final local verification
 
-- `npm test`: 216 tests passed across root contracts and application/shared UI suites; all nine workspace tasks succeeded.
+- `npm test`: 217 tests passed across root contracts and application/shared UI suites; all nine workspace tasks succeeded.
 - `npm run lint`, `npm run typecheck`: all nine workspace tasks passed.
 - `npm run build`: all seven applications passed, with documentation routes generated.
 - `npm audit --omit=dev --audit-level=high`: zero vulnerabilities.
@@ -45,3 +45,7 @@ Organization short description was updated after verifying active admin membersh
 The desktop/mobile Orca reference study and original implementation decisions are recorded in `docs/planning/2026-12-07-orca-reference-refinement.md`. All seven apps now prioritize concise actions and nearby product evidence, retain their identities and existing routes, and include source-backed workflow steps. The studio actual screenshots precede the system narrative; OpenScene gives the real editor a wider stage. TypeMCP 0.4.0 and TypeChain 0.2.3 examples separately passed strict public-package compilation and execution; Proxmox setup passed shell syntax verification. New tests failed before implementing workflow evidence, screenshot ordering, direct Windows download and updated primary propositions.
 
 The independent review of a2cad13a was COMMENTED, with no newly introduced blocking code findings but an unresolved TypeChain Vercel failure. Its dashboard URL is https://vercel.com/theorvane/type-chain/5BoY27BK69pahUwHZtS5J5Ns6mKP. The existing browser redirects to login and the local Vercel CLI configuration has no authenticated session; authorized Theorvane type-chain project build-log access or exported failure logs are required. No login, account switch, deployment-policy change or manual redeployment was attempted. The final head needs new CI/deployment status and an independent review; local success does not certify that remote deployment.
+
+## TypeChain deployment cache repair
+
+The owner supplied ENOENT at `/vercel/path0/apps/type-chain/.generated-docs/docs/api/decorator-api.md`. Removing `.next` and `.generated-docs`, then running the root filtered build reproduced a full Turbo cache hit with all fourteen traced generated files absent. The tracked public snapshot has thirteen regular, checksum-verified article files and no symlinks. npm `prebuild` ordering is correct on an uncached build; Turbo skips that whole command on a cache hit. The shared build outputs omitted `.generated-docs/**`. Adding that output preserves both TypeChain and TypeMCP generated documents. A real isolated Turbo fixture failed with the same ENOENT before the fix and passed afterward. An actual forced TypeChain build from missing output directories passed with zero cache hits; deleting outputs again and restoring the new cache produced all fourteen regular traced files and the decorator API HTML. Vercel project settings and full build-command logs remain unavailable; deployment verification is recorded separately rather than inferred from the local reproduction.
