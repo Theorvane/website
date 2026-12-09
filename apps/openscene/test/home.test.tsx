@@ -16,12 +16,13 @@ describe("OpenScene homepage", () => {
 		expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.tech/");
 	});
 
-	it("delivers the approved dark Workspace Surface instead of an appended generic panel", () => {
+	it("preserves real development-build editor and canvas evidence in the Juice layout", () => {
 		render(createElement(HomePage));
 
 		expect(screen.getByTestId("openscene-workspace-surface")).toBeTruthy();
-		expect(screen.getByRole("region", { name: /agent approval request/i })).toBeTruthy();
-		expect(screen.getAllByAltText("OpenScene").some((image) => image.getAttribute("src") === "/logo.svg")).toBe(true);
+		expect(screen.getByAltText(/desktop editor development build/i).getAttribute("src")).toBe("/screenshots/openscene-editor-1600.webp");
+		expect(screen.getByAltText(/development build node graph/i).getAttribute("src")).toBe("/screenshots/openscene-canvas-1600.webp");
+		expect(screen.getAllByAltText("").some((image) => image.getAttribute("src") === "/logo.svg")).toBe(true);
 	});
 
 	it("leads with the agent-driven editor rather than the capture-only workflow", () => {
@@ -66,7 +67,7 @@ describe("OpenScene homepage", () => {
 	it("names the capabilities the application actually ships", () => {
 		render(createElement(HomePage));
 
-		for (const capability of ["Edit", "Delegate", "Watch", "Review", "Connect", "Keep"]) {
+		for (const capability of ["Agent Chat", "Timeline editor", "Canvas review", "Privacy & control"]) {
 			expect(screen.getAllByRole("heading", { name: new RegExp(capability, "i") }).length).toBeGreaterThan(0);
 		}
 	});
@@ -78,7 +79,7 @@ describe("OpenScene homepage", () => {
 		expect(agentSection.textContent).toContain("addClipToTimeline");
 		expect(agentSection.textContent).toContain("watchProjectVideo");
 		expect(agentSection.textContent).toContain("AutoClip");
-		expect(screen.getByText(/asks for approval/i)).toBeTruthy();
+		expect(agentSection.textContent).toMatch(/asks for approval/i);
 	});
 
 	it("describes supported provider choice and the local model boundary", () => {
