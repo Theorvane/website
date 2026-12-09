@@ -1,0 +1,16 @@
+Juice design source supplied and selected by the owner on 2026-12-09.
+Original HTML SHA256: 42b12f3f10a709eae9cb702155255fc910432c1b05c16e5121995b2d40a74cdd
+
+interview.webp is a WebP rendition of the AI-generated illustrative image
+https://images.tryjuice.ai/assets/gen_9TdpAkWUVOf8T3oTudce1pEU/0.jpg
+It is not an OpenScene screenshot or an example of OpenScene-generated output.
+
+hero-ridges.svg and closing-waves.svg are static first-frame renditions of
+the decorative drawing formulas in the supplied source, ported without its scripts.
+
+Inter 400 and 500: https://fonts.google.com/specimen/Inter
+JetBrains Mono 400: https://fonts.google.com/specimen/JetBrains+Mono
+Font files retrieved from fonts.gstatic.com; accompanying OFL licenses retained.
+
+Actual editor/canvas screenshots are separate, in ../screenshots/.
+See ../screenshots/NOTICE.txt for their upstream source and reuse notices.
