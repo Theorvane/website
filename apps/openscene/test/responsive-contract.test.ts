@@ -10,20 +10,21 @@ describe("OpenScene narrow layout", () => {
 		expect(css).toMatch(/@media\(max-width:760px\)\{[\s\S]*?\.actions\{[^}]*flex-direction:column/);
 	});
 
-	it("collapses the documentation sidebar into a single column on narrow screens", async () => {
+	it("collapses the Juice documentation layout and sidebar drawer on narrow screens", async () => {
 		const css = await readFile("app/docs/docs.css", "utf8");
 
-		expect(css).toMatch(/@media\(max-width:900px\)\{[\s\S]*?\.doc-layout\{[^}]*grid-template-columns:1fr/);
-		expect(css).toMatch(/@media\(max-width:900px\)\{[\s\S]*?\.doc-main\{[^}]*order:1/);
-		expect(css).toMatch(/@media\(max-width:900px\)\{[\s\S]*?\.doc-sidebar\{[^}]*order:2[^}]*position:static/);
-		expect(css).toMatch(/@media\(max-width:900px\)\{[\s\S]*?\.doc-index dl\{[^}]*grid-template-columns:1fr/);
+		expect(css).toMatch(/@media\s*\(max-width:\s*1200px\)\s*\{[\s\S]*?\.toc\s*\{[^}]*display:\s*none/);
+		expect(css).toMatch(/@media\s*\(max-width:\s*860px\)\s*\{[\s\S]*?\.mobile-menu-btn\s*\{[^}]*display:\s*inline-flex/);
+		expect(css).toMatch(/@media\s*\(max-width:\s*860px\)\s*\{[\s\S]*?\.docs-shell[^{]*\{[^}]*grid-template-columns:\s*1fr/);
+		expect(css).toMatch(/@media\s*\(max-width:\s*860px\)\s*\{[\s\S]*?\.sidebar\s*\{[^}]*position:\s*fixed[^}]*transform:\s*translateX\(-100%\)/);
+		expect(css).toMatch(/@media\s*\(max-width:\s*860px\)\s*\{[\s\S]*?\.guide-grid[^{]*\{[^}]*grid-template-columns:\s*1fr/);
 	});
 
 	it("keeps wide documentation blocks scrolling inside their own container", async () => {
 		const css = await readFile("app/docs/docs.css", "utf8");
 
-		expect(css).toMatch(/\.doc-table\{[^}]*overflow-x:auto/);
-		expect(css).toMatch(/\.doc-code\{[^}]*overflow-x:auto/);
-		expect(css).toMatch(/\.doc-figure img\{[^}]*width:100%[^}]*height:auto/);
+		expect(css).toMatch(/\.doc-table\s*\{[^}]*overflow-x:\s*auto/);
+		expect(css).toMatch(/\.doc-code\s*\{[^}]*overflow-x:\s*auto/);
+		expect(css).toMatch(/\.doc-figure img\s*\{[^}]*width:\s*100%[^}]*height:\s*auto/);
 	});
 });
