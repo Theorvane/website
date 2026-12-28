@@ -7,7 +7,7 @@ This chapter continues a strict TypeScript Petstore workspace with one TypeChain
 ## Before you start
 
 - Node.js 20 or later and npm.
-- A strict ESM TypeScript workspace. You can use the [TypeMCP Petstore project setup](https://typemcp.theorvane.tech/docs/build/petstore-project-setup) or an equivalent application project.
+- A strict ESM TypeScript workspace. You can use the [TypeMCP Petstore project setup](https://typemcp.theorvane.dev/docs/build/petstore-project-setup) or an equivalent application project.
 - A runtime schema library such as Zod. TypeScript parameter types alone are not executable tool schemas.
 
 ## Workspace checkpoint

@@ -4,7 +4,7 @@ import "@theorvane/ui/showcase.css";
 import "@theorvane/ui/landing.css";
 import "./globals.css";
 
-const siteUrl = new URL("https://planguard.theorvane.tech");
+const siteUrl = new URL("https://planguard.theorvane.dev");
 const title = "PlanGuard — Terraform plan review in GitHub Actions";
 const description = "Terraform-plan review in GitHub Actions with optional bring-your-own AI explanation. Deterministic policy owns verdicts; your team owns apply.";
 
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 	description,
 	applicationName: "PlanGuard",
 	keywords: ["PlanGuard", "Terraform", "Terraform plan", "infrastructure as code", "pull request review", "change review", "blast radius", "IaC", "DevOps", "Theorvane"],
-	authors: [{ name: "Theorvane", url: "https://theorvane.tech" }],
+	authors: [{ name: "Theorvane", url: "https://theorvane.dev" }],
 	creator: "Theorvane",
 	publisher: "Theorvane",
 	category: "technology",

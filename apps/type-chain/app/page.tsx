@@ -2,15 +2,15 @@ import { ExternalLink, SkipLink, WorkflowSteps } from "@theorvane/ui";
 
 import { exampleSource, landingExample } from "../lib/landing-example";
 
-const siteUrl = "https://typechain.theorvane.tech/";
+const siteUrl = "https://typechain.theorvane.dev/";
 const github = "https://github.com/Theorvane/type-chain";
 const npm = "https://www.npmjs.com/package/@theorvane/type-chain";
 
 const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
-		{ "@type": "SoftwareSourceCode", "@id": `${siteUrl}#package`, name: "TypeChain", url: siteUrl, description: "Decorator-first, type-safe authoring for LangChain JS tools and agents, with model choice, credentials, policy, and deployment left to the application.", codeRepository: github, programmingLanguage: "TypeScript", runtimePlatform: "Node.js", license: "https://opensource.org/licenses/MIT", isAccessibleForFree: true, sameAs: npm, author: { "@id": "https://theorvane.tech/#organization" } },
-		{ "@type": "WebSite", "@id": `${siteUrl}#website`, name: "TypeChain", url: siteUrl, inLanguage: "en", publisher: { "@id": "https://theorvane.tech/#organization" } },
+		{ "@type": "SoftwareSourceCode", "@id": `${siteUrl}#package`, name: "TypeChain", url: siteUrl, description: "Decorator-first, type-safe authoring for LangChain JS tools and agents, with model choice, credentials, policy, and deployment left to the application.", codeRepository: github, programmingLanguage: "TypeScript", runtimePlatform: "Node.js", license: "https://opensource.org/licenses/MIT", isAccessibleForFree: true, sameAs: npm, author: { "@id": "https://theorvane.dev/#organization" } },
+		{ "@type": "WebSite", "@id": `${siteUrl}#website`, name: "TypeChain", url: siteUrl, inLanguage: "en", publisher: { "@id": "https://theorvane.dev/#organization" } },
 	],
 };
 const stages = [["01", "Declare", "Use Stage 3 decorators to place names, descriptions, and schemas beside real methods."], ["02", "Define", "Read immutable, receiver-bound definitions without hiding the contract."], ["03", "Adapt", "Create LangChain tools or use the in-process TypeMCP bridge through focused adapters."], ["04", "Own", "Keep models, credentials, authorization, policy, state, hosting, and deployment in the application."]] as const;
@@ -24,6 +24,6 @@ export default function HomePage() {
 			<section className="workflow-section shell" id="tools" aria-label="TypeChain ownership flow"><div className="workflow-heading"><p className="eyebrow">From method to model-facing tool</p><h2>Declare the tool.<br />Choose the integration.</h2><p>Each step has an inspectable contract. Models and runtime authority remain with your application.</p></div><WorkflowSteps steps={stages.map(([, title, description]) => ({ title, description, evidenceHref: exampleSource, evidenceLabel: `Read the published ${title.toLowerCase()} boundary` }))} /></section>
 			<section className="architecture shell" id="boundaries"><p className="eyebrow">Runtime boundary</p><h2>Metadata in.<br />Ownership stays out.</h2><ol>{stages.map(([number, title, description]) => <li key={title}><span>{number}</span><strong>{title}</strong> — {description}</li>)}</ol></section>
 			<section className="start shell"><p className="eyebrow">Get started</p><h2>Start with a tool.<br />Keep the system yours.</h2><div className="actions"><a className="button primary" href="/docs/getting-started">Getting started</a><ExternalLink className="button" href={github}>View source ↗</ExternalLink></div></section></main>
-		<footer className="site-footer"><div className="shell footer-grid"><div className="footer-brand"><a className="logo" href="#top"><img className="logo__mark" src="/logo.svg" alt="" width="22" height="22" />TYPE<span>CHAIN</span></a><p>Decorator-first, type-safe authoring for LangChain tools and agents.</p></div><nav aria-label="TypeChain footer" className="footer-nav"><div><strong>Explore</strong><a href="/docs">Documentation</a><a href="/docs/getting-started">Getting started</a></div><div><strong>Project</strong><ExternalLink href={github}>GitHub ↗</ExternalLink><ExternalLink href={npm}>npm ↗</ExternalLink></div><div><strong>Company</strong><ExternalLink href="https://theorvane.tech/">Theorvane ↗</ExternalLink></div></nav></div><div className="shell footer-legal"><span>© 2026 Theorvane. TypeChain is open source.</span><span>Typed tools. Explicit boundaries.</span></div></footer>
+		<footer className="site-footer"><div className="shell footer-grid"><div className="footer-brand"><a className="logo" href="#top"><img className="logo__mark" src="/logo.svg" alt="" width="22" height="22" />TYPE<span>CHAIN</span></a><p>Decorator-first, type-safe authoring for LangChain tools and agents.</p></div><nav aria-label="TypeChain footer" className="footer-nav"><div><strong>Explore</strong><a href="/docs">Documentation</a><a href="/docs/getting-started">Getting started</a></div><div><strong>Project</strong><ExternalLink href={github}>GitHub ↗</ExternalLink><ExternalLink href={npm}>npm ↗</ExternalLink></div><div><strong>Company</strong><ExternalLink href="https://theorvane.dev/">Theorvane ↗</ExternalLink></div></nav></div><div className="shell footer-legal"><span>© 2026 Theorvane. TypeChain is open source.</span><span>Typed tools. Explicit boundaries.</span></div></footer>
 	</>;
 }

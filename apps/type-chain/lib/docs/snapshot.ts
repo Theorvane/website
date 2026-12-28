@@ -17,7 +17,7 @@ export async function readSnapshotDocument(sourcePath: string, root = resolve(pr
 		if (!value || typeof value !== "object") throw new Error("Invalid documentation snapshot entry");
 		const entry = value as Record<string, unknown>;
 		const edition = editions.find((candidate) => candidate.sourcePath === entry.sourcePath);
-		if (!edition || seen.has(edition.sourcePath) || entry.route !== edition.document.route || entry.url !== `https://typechain.theorvane.tech${edition.document.route}` || typeof entry.sha256 !== "string" || !/^[a-f0-9]{64}$/.test(entry.sha256)) {
+		if (!edition || seen.has(edition.sourcePath) || entry.route !== edition.document.route || entry.url !== `https://typechain.theorvane.dev${edition.document.route}` || typeof entry.sha256 !== "string" || !/^[a-f0-9]{64}$/.test(entry.sha256)) {
 			throw new Error("Invalid documentation snapshot provenance");
 		}
 		seen.add(edition.sourcePath);

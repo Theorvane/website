@@ -3,7 +3,7 @@ import "@theorvane/design-tokens/tokens.css";
 import "@theorvane/ui/showcase.css";
 import "./globals.css";
 
-const siteUrl = new URL("https://theorvane.tech");
+const siteUrl = new URL("https://theorvane.dev");
 const title = "Theorvane — independent software studio";
 const description = "Explore Theorvane developer tools, creative software, and infrastructure clients. Released projects, public source, and clear development boundaries.";
 
@@ -13,10 +13,11 @@ export const metadata: Metadata = {
 	description,
 	applicationName: "Theorvane",
 	keywords: ["AI-native web", "developer tools", "TypeScript", "MCP", "open source"],
-	authors: [{ name: "Theorvane", url: "https://theorvane.tech" }],
+	authors: [{ name: "Theorvane", url: "https://theorvane.dev" }],
 	creator: "Theorvane",
 	publisher: "Theorvane",
 	category: "technology",
+	verification: { google: "eTkif4E2oLihfKV3r3IFBAmIxYeUqQUGywN0eEWIeWU" },
 	alternates: { canonical: "/" },
 	robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
 	openGraph: {

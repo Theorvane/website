@@ -4,7 +4,7 @@ import { DocsSidebar } from "../../components/docs/docs-components";
 import { sourceCommit } from "../../lib/docs/manifest";
 import { getAllDocuments } from "../../lib/docs/repository";
 
-const canonicalBase = "https://typechain.theorvane.tech";
+const canonicalBase = "https://typechain.theorvane.dev";
 
 export const metadata: Metadata = {
   title: "Documentation | TypeChain",

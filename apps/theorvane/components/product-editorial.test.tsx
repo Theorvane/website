@@ -6,7 +6,7 @@ import { ProductEditorial } from "./product-editorial";
 const products = [
 	{
 		description: "A decorator-first TypeScript toolkit for MCP metadata declarations and immutable reads.",
-		href: "https://typemcp.theorvane.tech/",
+		href: "https://typemcp.theorvane.dev/",
 		icon: "/products/typemcp.svg",
 		iconAlt: "TypeMCP official product mark",
 		name: "TypeMCP",
@@ -15,7 +15,7 @@ const products = [
 	},
 	{
 		description: "A decorator-first, type-safe authoring layer for LangChain JS tools and agents.",
-		href: "https://typechain.theorvane.tech/",
+		href: "https://typechain.theorvane.dev/",
 		icon: "/products/typechain.svg",
 		iconAlt: "TypeChain official product mark",
 		name: "TypeChain",

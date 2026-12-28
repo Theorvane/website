@@ -45,7 +45,7 @@ export default function OpenGraphImage() {
 				</div>
 
 				<div style={{ display: "flex", justifyContent: "space-between", fontSize: 26, color: muted }}>
-					<div style={{ display: "flex" }}>planguard.theorvane.tech</div>
+					<div style={{ display: "flex" }}>planguard.theorvane.dev</div>
 					<div style={{ display: "flex" }}>We review the change · you keep the apply</div>
 				</div>
 			</div>

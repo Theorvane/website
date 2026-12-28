@@ -21,19 +21,19 @@ describe("LabFox technical SEO", () => {
 	});
 
 	it("publishes canonical and social metadata for the subdomain", () => {
-		expect(metadata.metadataBase?.toString()).toBe("https://labfox.theorvane.tech/");
+		expect(metadata.metadataBase?.toString()).toBe("https://labfox.theorvane.dev/");
 		expect(metadata.alternates?.canonical).toBe("/");
 		expect(metadata.applicationName).toBe("LabFox");
 		expect(metadata.robots).toMatchObject({ index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } });
-		expect(metadata.openGraph?.url?.toString()).toBe("https://labfox.theorvane.tech/");
+		expect(metadata.openGraph?.url?.toString()).toBe("https://labfox.theorvane.dev/");
 		expect((metadata.twitter as { card?: string } | undefined)?.card).toBe("summary_large_image");
 	});
 
 	it("publishes crawl directives and a canonical sitemap", () => {
 		expect(robots().rules).toMatchObject({ userAgent: "*", allow: "/" });
-		expect(robots().sitemap).toBe("https://labfox.theorvane.tech/sitemap.xml");
-		expect(robots().host).toBe("https://labfox.theorvane.tech");
-		expect(sitemap()).toEqual([{ url: "https://labfox.theorvane.tech/", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 1 }]);
+		expect(robots().sitemap).toBe("https://labfox.theorvane.dev/sitemap.xml");
+		expect(robots().host).toBe("https://labfox.theorvane.dev");
+		expect(sitemap()).toEqual([{ url: "https://labfox.theorvane.dev/", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 1 }]);
 	});
 
 	it("renders SoftwareApplication JSON-LD naming Theorvane as publisher", () => {

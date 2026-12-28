@@ -4,9 +4,9 @@
 
 This repository delivers four independently deployable public Next.js applications:
 
-- `apps/theorvane/`: the Theorvane brand site, canonical at `https://theorvane.tech`
-- `apps/type-mcp/`: the TypeMCP product site, canonical at `https://typemcp.theorvane.tech`
-- `apps/type-chain/`: the TypeChain product site, canonical at `https://typechain.theorvane.tech`
+- `apps/theorvane/`: the Theorvane brand site, canonical at `https://theorvane.dev`
+- `apps/type-mcp/`: the TypeMCP product site, canonical at `https://typemcp.theorvane.dev`
+- `apps/type-chain/`: the TypeChain product site, canonical at `https://typechain.theorvane.dev`
 - `apps/openscene/`: the OpenScene local-first product site, canonical at `https://openscene.app`, with bilingual usage documentation at `/docs` (English) and `/docs/ko` (Korean)
 - `packages/`: neutral shared UI and design tokens only
 - `docs/`: approved product and design specifications
@@ -66,7 +66,7 @@ Keep labels focused; do not add unrelated labels merely for coverage.
 
 - Pin GitHub Actions to immutable full commit SHAs.
 - Do not put tokens, credentials, or secrets in repository files, logs, commits, or task briefs.
-- Preserve canonical host behavior: `www.theorvane.tech` redirects permanently to `theorvane.tech`, and `openvideo.theorvane.tech`, `open-video.app`, and `www.open-video.app` each redirect permanently to `openscene.app`. Every former OpenScene hostname must stay attached to its Vercel project for those redirects to be reached.
+- Preserve canonical host behavior: `www.theorvane.dev` redirects permanently to `theorvane.dev`, and `openvideo.theorvane.tech`, `open-video.app`, and `www.open-video.app` each redirect permanently to `openscene.app`. Every former OpenScene hostname must stay attached to its Vercel project for those redirects to be reached.
 - Keep website claims aligned with the published TypeMCP capability boundary.
 - Generated output such as `.next/`, `dist/`, coverage, logs, and `node_modules/` must not be committed.
 

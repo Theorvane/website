@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const siteUrl = "https://proxmox.theorvane.tech";
+const siteUrl = "https://proxmox.theorvane.dev";
 
 export default function robots(): MetadataRoute.Robots {
 	return {
