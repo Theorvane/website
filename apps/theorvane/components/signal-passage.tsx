@@ -4,7 +4,7 @@ const scenes = [
 	{
 		alt: "TypeMCP editorial artwork showing a declared contract in porcelain and magenta.",
 		description: "Make MCP declarations and immutable read shapes visible before they enter the rest of your system.",
-		href: "https://typemcp.theorvane.tech/",
+		href: "https://typemcp.theorvane.dev/",
 		image: "/editorial-signal/passage/declare.webp",
 		label: "Declare",
 		link: "Visit TypeMCP ↗",
@@ -13,7 +13,7 @@ const scenes = [
 	{
 		alt: "TypeChain editorial artwork showing typed composition at a deliberate edge.",
 		description: "Author typed tools and agents at the integration edge while models, policy, credentials, and deployment remain yours.",
-		href: "https://typechain.theorvane.tech/",
+		href: "https://typechain.theorvane.dev/",
 		image: "/editorial-signal/passage/compose.webp",
 		label: "Compose",
 		link: "Visit TypeChain ↗",

@@ -2,7 +2,7 @@
 
 ## Scope
 
-Create the independently deployable `apps/type-chain` Next.js application for `https://typechain.theorvane.tech`: a TypeChain landing page plus a static documentation portal at `/docs` and `/docs/[...slug]`.
+Create the independently deployable `apps/type-chain` Next.js application for `https://typechain.theorvane.dev`: a TypeChain landing page plus a static documentation portal at `/docs` and `/docs/[...slug]`.
 
 ## Product boundary
 

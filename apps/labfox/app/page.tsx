@@ -1,8 +1,8 @@
 import { ExternalLink, ProductScreenshot, SkipLink } from "@theorvane/ui";
 
 const github = "https://github.com/Theorvane/labfox";
-const studio = "https://theorvane.tech/";
-const siteUrl = "https://labfox.theorvane.tech/";
+const studio = "https://theorvane.dev/";
+const siteUrl = "https://labfox.theorvane.dev/";
 
 const features = [
 	{

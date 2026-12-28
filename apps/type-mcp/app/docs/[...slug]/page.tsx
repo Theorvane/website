@@ -6,7 +6,7 @@ import { availableLocales, documentEditions, documentLocale, localizedRoute } fr
 import { getAllDocuments, getDocument } from "../../../lib/docs/repository";
 import { defaultDocumentLocale, type DocumentLocale } from "../../../lib/docs/types";
 
-const canonicalBase = "https://typemcp.theorvane.tech";
+const canonicalBase = "https://typemcp.theorvane.dev";
 
 export function generateStaticParams() {
   return documentEditions().map((edition) => ({ slug: edition.document.route.replace("/docs/", "").split("/") }));
@@ -48,7 +48,7 @@ function documentSchema(route: string, title: string, summary: string, locale: D
   return {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "TechArticle", "@id": `${url}#article`, headline: title, description: summary, url, inLanguage: locale, isPartOf: { "@id": `${canonicalBase}/#website` }, about: { "@id": `${canonicalBase}/#package` }, publisher: { "@id": "https://theorvane.tech/#organization" } },
+      { "@type": "TechArticle", "@id": `${url}#article`, headline: title, description: summary, url, inLanguage: locale, isPartOf: { "@id": `${canonicalBase}/#website` }, about: { "@id": `${canonicalBase}/#package` }, publisher: { "@id": "https://theorvane.dev/#organization" } },
       { "@type": "BreadcrumbList", "@id": `${url}#breadcrumbs`, itemListElement: [
         { "@type": "ListItem", position: 1, name: "TypeMCP", item: `${canonicalBase}/` },
         { "@type": "ListItem", position: 2, name: "Documentation", item: `${canonicalBase}/docs` },

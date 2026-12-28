@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 import { publicDocuments } from "../lib/docs/manifest";
 
-const baseUrl = "https://typemcp.theorvane.tech";
+const baseUrl = "https://typemcp.theorvane.dev";
 // Bump when published page content changes. A build timestamp would report freshness that did not happen.
 const lastModified = "2026-12-07";
 

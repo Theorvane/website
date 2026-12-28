@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 	description,
 	applicationName: "OpenScene",
 	keywords: ["OpenScene", "AI video editor", "AI agent", "local-first", "video editor", "timeline", "node canvas", "Electron", "open source"],
-	authors: [{ name: "Theorvane", url: "https://theorvane.tech" }],
+	authors: [{ name: "Theorvane", url: "https://theorvane.dev" }],
 	creator: "Theorvane",
 	publisher: "Theorvane",
 	category: "technology",

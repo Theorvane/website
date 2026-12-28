@@ -91,7 +91,7 @@ def main():
             raise ValueError("Unsafe route")
         if not re.fullmatch(r"docs/[a-z0-9/-]+\.md", source_path) or ".." in source_path:
             raise ValueError("Unsafe path")
-        url = "https://typechain.theorvane.tech" + route
+        url = "https://typechain.theorvane.dev" + route
         with opener.open(url, timeout=30) as response:
             if response.status != 200 or response.url != url:
                 raise ValueError("Unexpected source")

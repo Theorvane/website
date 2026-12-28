@@ -2,14 +2,14 @@ import { ExternalLink, ProductScreenshot, SkipLink, WorkflowSteps } from "@theor
 
 import { ProductEditorial } from "../components/product-editorial";
 
-const siteUrl = "https://theorvane.tech/";
+const siteUrl = "https://theorvane.dev/";
 const github = "https://github.com/Theorvane";
-const typeMcp = "https://typemcp.theorvane.tech/";
-const typeChain = "https://typechain.theorvane.tech/";
+const typeMcp = "https://typemcp.theorvane.dev/";
+const typeChain = "https://typechain.theorvane.dev/";
 const openScene = "https://openscene.app/";
-const labFox = "https://labfox.theorvane.tech/";
-const planGuard = "https://planguard.theorvane.tech/";
-const proxmoxMcp = "https://proxmox.theorvane.tech/";
+const labFox = "https://labfox.theorvane.dev/";
+const planGuard = "https://planguard.theorvane.dev/";
+const proxmoxMcp = "https://proxmox.theorvane.dev/";
 
 const products = [
 	{

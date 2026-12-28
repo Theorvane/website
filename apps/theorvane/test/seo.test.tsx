@@ -23,10 +23,10 @@ describe("Theorvane technical SEO", () => {
 	});
 
 	it("publishes canonical and social metadata for the apex domain", () => {
-		expect(metadata.metadataBase?.toString()).toBe("https://theorvane.tech/");
+		expect(metadata.metadataBase?.toString()).toBe("https://theorvane.dev/");
 		expect(metadata.alternates?.canonical).toBe("/");
 		expect(metadata.robots).toMatchObject({ index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } });
-		expect(metadata.openGraph?.url?.toString()).toBe("https://theorvane.tech/");
+		expect(metadata.openGraph?.url?.toString()).toBe("https://theorvane.dev/");
 		expect((metadata.twitter as { card?: string } | undefined)?.card).toBe("summary_large_image");
 		expect(metadata.icons).toEqual({
 			icon: [{ url: "/icon.png", sizes: "460x460", type: "image/png" }],
@@ -35,9 +35,15 @@ describe("Theorvane technical SEO", () => {
 		});
 	});
 
+	it("publishes Google Search Console verification for theorvane.dev", () => {
+		expect(metadata.verification).toMatchObject({
+			google: "eTkif4E2oLihfKV3r3IFBAmIxYeUqQUGywN0eEWIeWU",
+		});
+	});
+
 	it("publishes crawl directives and a canonical sitemap", () => {
 		expect(robots().rules).toMatchObject({ userAgent: "*", allow: "/" });
-		expect(robots().sitemap).toBe("https://theorvane.tech/sitemap.xml");
+		expect(robots().sitemap).toBe("https://theorvane.dev/sitemap.xml");
 	});
 
 	it("renders accurate organization and website JSON-LD", () => {
@@ -46,8 +52,8 @@ describe("Theorvane technical SEO", () => {
 		const graph = JSON.parse(schema.textContent ?? "{}") as { "@graph"?: Array<Record<string, string>> };
 		expect(graph["@graph"]).toEqual(
 			expect.arrayContaining([
-				expect.objectContaining({ "@type": "Organization", name: "Theorvane", url: "https://theorvane.tech/" }),
-				expect.objectContaining({ "@type": "WebSite", name: "Theorvane", url: "https://theorvane.tech/" }),
+				expect.objectContaining({ "@type": "Organization", name: "Theorvane", url: "https://theorvane.dev/" }),
+				expect.objectContaining({ "@type": "WebSite", name: "Theorvane", url: "https://theorvane.dev/" }),
 			]),
 		);
 	});
@@ -58,7 +64,7 @@ describe("Theorvane technical SEO", () => {
 	});
 
 	it("declares the canonical host and a dated sitemap entry", () => {
-		expect(robots().host).toBe("https://theorvane.tech");
-		expect(sitemap()).toEqual([{ url: "https://theorvane.tech/", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 1 }]);
+		expect(robots().host).toBe("https://theorvane.dev");
+		expect(sitemap()).toEqual([{ url: "https://theorvane.dev/", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 1 }]);
 	});
 });

@@ -4,13 +4,13 @@ A Next.js monorepo containing independently deployable public websites for **The
 
 ## Apps
 
-- `apps/theorvane` — the Theorvane brand homepage at `https://theorvane.tech`
-- `apps/type-mcp` — the TypeMCP product site and technical documentation at `https://typemcp.theorvane.tech`
-- `apps/type-chain` — the TypeChain product site and technical documentation at `https://typechain.theorvane.tech`
+- `apps/theorvane` — the Theorvane brand homepage at `https://theorvane.dev`
+- `apps/type-mcp` — the TypeMCP product site and technical documentation at `https://typemcp.theorvane.dev`
+- `apps/type-chain` — the TypeChain product site and technical documentation at `https://typechain.theorvane.dev`
 - `apps/openscene` — the OpenScene local-first hybrid AI video-editor product site at `https://openscene.app`; current AI capabilities remain explicitly availability-scoped in the approved product direction
-- `apps/labfox` — the GitLab workflow client product site at `https://labfox.theorvane.tech`
-- `apps/planguard` — the Terraform-plan review Action product site at `https://planguard.theorvane.tech`
-- `apps/proxmox` — the local stdio Proxmox MCP product site at `https://proxmox.theorvane.tech`
+- `apps/labfox` — the GitLab workflow client product site at `https://labfox.theorvane.dev`
+- `apps/planguard` — the Terraform-plan review Action product site at `https://planguard.theorvane.dev`
+- `apps/proxmox` — the local stdio Proxmox MCP product site at `https://proxmox.theorvane.dev`
 
 ## OpenScene documentation
 
@@ -25,7 +25,7 @@ Claims in this documentation must match OpenScene's actual build. The homepage o
 
 ## TypeMCP documentation
 
-The TypeMCP documentation portal is published at `https://typemcp.theorvane.tech/docs`. It renders the approved documents from `Theorvane/type-mcp/docs/` at a pinned source commit rather than maintaining a second authored documentation set. Run the following command to refresh the generated local cache after intentionally advancing the source commit in `apps/type-mcp/lib/docs/manifest.ts`:
+The TypeMCP documentation portal is published at `https://typemcp.theorvane.dev/docs`. It renders the approved documents from `Theorvane/type-mcp/docs/` at a pinned source commit rather than maintaining a second authored documentation set. Run the following command to refresh the generated local cache after intentionally advancing the source commit in `apps/type-mcp/lib/docs/manifest.ts`:
 
 ```bash
 npm run sync:docs --workspace=@theorvane/type-mcp-site
@@ -35,7 +35,7 @@ The homepage describes released `@theorvane/type-mcp@0.4.0`; the local portal re
 
 ## TypeChain documentation
 
-The TypeChain portal is published at `https://typechain.theorvane.tech/docs`. It preserves thirteen already-public 0.1.1 documentation articles in a reviewed local archive because the original public source URL is unavailable. The homepage describes the public npm package 0.2.3. Provenance, MIT reuse permission, source hashes, rendered-text checks and deliberate update instructions are in [`apps/type-chain/docs-snapshot/README.md`](apps/type-chain/docs-snapshot/README.md). Normal builds never fetch a nonpublic source. Populate the integrity-checked local cache with:
+The TypeChain portal is published at `https://typechain.theorvane.dev/docs`. It preserves thirteen already-public 0.1.1 documentation articles in a reviewed local archive because the original public source URL is unavailable. The homepage describes the public npm package 0.2.3. Provenance, MIT reuse permission, source hashes, rendered-text checks and deliberate update instructions are in [`apps/type-chain/docs-snapshot/README.md`](apps/type-chain/docs-snapshot/README.md). Normal builds never fetch a nonpublic source. Populate the integrity-checked local cache with:
 
 ```bash
 npm run sync:docs --workspace=@theorvane/type-chain-site

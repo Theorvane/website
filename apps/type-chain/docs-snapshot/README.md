@@ -1,6 +1,6 @@
 # TypeChain public documentation archive
 
-This archive preserves the thirteen documentation articles already published at `https://typechain.theorvane.tech/docs` on 7 December 2026. It covers the site's historical `@theorvane/type-chain@0.1.1` documentation and original source commit `90152f97834dacfe7211786bc98227185950e2e0`. It does not claim to reproduce the original Markdown bytes or to document the current npm package.
+This archive preserves the thirteen documentation articles already published at `https://typechain.theorvane.dev/docs` on 7 December 2026. It covers the site's historical `@theorvane/type-chain@0.1.1` documentation and original source commit `90152f97834dacfe7211786bc98227185950e2e0`. It does not claim to reproduce the original Markdown bytes or to document the current npm package.
 
 ## Source and reuse permission
 

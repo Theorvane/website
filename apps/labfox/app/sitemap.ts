@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const siteUrl = "https://labfox.theorvane.tech";
+const siteUrl = "https://labfox.theorvane.dev";
 // Bump when published page content changes. A build timestamp would report freshness that did not happen.
 const lastModified = "2026-12-07";
 

@@ -19,7 +19,7 @@ A separate, static, independently deployable Next.js product site under `apps/op
 
 - Source: `https://github.com/Theorvane/openscene`
 - Releases: `https://github.com/Theorvane/openscene/releases`
-- Studio: `https://theorvane.tech/`
+- Studio: `https://theorvane.dev/`
 
 ## Quality gates
 

@@ -4,7 +4,7 @@ import "@theorvane/ui/showcase.css";
 import "@theorvane/ui/landing.css";
 import "./globals.css";
 
-const siteUrl = new URL("https://labfox.theorvane.tech");
+const siteUrl = new URL("https://labfox.theorvane.dev");
 const title = "LabFox — the GitLab workflow client for every platform";
 const description = "LabFox is a cross-platform GitLab client for merge requests, code review, and CI/CD — on Android, iOS, Windows, and macOS, with first-class self-hosted support.";
 
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 	description,
 	applicationName: "LabFox",
 	keywords: ["LabFox", "GitLab", "GitLab client", "merge requests", "code review", "CI/CD", "self-hosted", "Flutter", "cross-platform"],
-	authors: [{ name: "Theorvane", url: "https://theorvane.tech" }],
+	authors: [{ name: "Theorvane", url: "https://theorvane.dev" }],
 	creator: "Theorvane",
 	publisher: "Theorvane",
 	category: "technology",

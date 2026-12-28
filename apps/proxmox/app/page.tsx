@@ -1,9 +1,9 @@
 import { ExternalLink, SkipLink } from "@theorvane/ui";
 
 const github = "https://github.com/Theorvane/proxmox-mcp";
-const studio = "https://theorvane.tech/";
-const typemcp = "https://typemcp.theorvane.tech/";
-const siteUrl = "https://proxmox.theorvane.tech/";
+const studio = "https://theorvane.dev/";
+const typemcp = "https://typemcp.theorvane.dev/";
+const siteUrl = "https://proxmox.theorvane.dev/";
 
 const features = [
 	{

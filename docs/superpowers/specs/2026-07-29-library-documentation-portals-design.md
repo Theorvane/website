@@ -7,7 +7,7 @@
 
 ## Purpose
 
-Make `typemcp.theorvane.tech/docs` and `typechain.theorvane.tech/docs` feel like polished library documentation rather than a flat list of source files. A developer should be able to identify a supported capability, understand its boundary, reach a verified example, and continue to the appropriate API or integration guide without guessing.
+Make `typemcp.theorvane.dev/docs` and `typechain.theorvane.dev/docs` feel like polished library documentation rather than a flat list of source files. A developer should be able to identify a supported capability, understand its boundary, reach a verified example, and continue to the appropriate API or integration guide without guessing.
 
 The public documentation will use a **reference-first** approach:
 
@@ -171,7 +171,7 @@ For each source repository:
 2. run source synchronization;
 3. run focused tests, `npm test`, `npm run lint`, `npm run typecheck`, `npm run build`, `npm audit --omit=dev --audit-level=high`, and `git diff --check`;
 4. verify local documentation routes at desktop and narrow viewport sizes;
-5. after release promotion, verify public `typemcp.theorvane.tech/docs` and `typechain.theorvane.tech/docs` plus at least one detailed guide per product.
+5. after release promotion, verify public `typemcp.theorvane.dev/docs` and `typechain.theorvane.dev/docs` plus at least one detailed guide per product.
 
 ## Non-goals
 

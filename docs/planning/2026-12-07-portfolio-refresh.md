@@ -16,10 +16,10 @@ All seven existing deployments receive deliberate landing-page and navigation up
 
 | App | Canonical host | Documentation preserved | Visual direction / screenshot availability |
 | --- | --- | --- | --- |
-| theorvane | theorvane.tech | n/a | Porcelain editorial studio and product atlas; selected real product screens |
-| type-mcp | typemcp.theorvane.tech | /docs and existing English/Korean articles | Cobalt contract workbench; no actual UI screenshot in public source, use real code |
-| type-chain | typechain.theorvane.tech | /docs and thirteen archived articles | Emerald composition notebook; no suitable real UI screenshot, use public code |
+| theorvane | theorvane.dev | n/a | Porcelain editorial studio and product atlas; selected real product screens |
+| type-mcp | typemcp.theorvane.dev | /docs and existing English/Korean articles | Cobalt contract workbench; no actual UI screenshot in public source, use real code |
+| type-chain | typechain.theorvane.dev | /docs and thirteen archived articles | Emerald composition notebook; no suitable real UI screenshot, use public code |
 | openscene | openscene.app | /docs and /docs/ko routes retained as historical guides | Dark creative workspace with real 0.11.0 editor and canvas screenshots |
-| labfox | labfox.theorvane.tech | Existing section anchors | Warm, light mobile-first editorial layout with official public GitLab demo screenshots |
-| planguard | planguard.theorvane.tech | Existing section anchors | Neutral plan-review sheet with coral accent and literal workflow illustration; public source has no suitable real screenshot |
-| proxmox | proxmox.theorvane.tech | Existing section anchors | Cyan infrastructure field guide and verified install command; no public screenshot or GUI product |
+| labfox | labfox.theorvane.dev | Existing section anchors | Warm, light mobile-first editorial layout with official public GitLab demo screenshots |
+| planguard | planguard.theorvane.dev | Existing section anchors | Neutral plan-review sheet with coral accent and literal workflow illustration; public source has no suitable real screenshot |
+| proxmox | proxmox.theorvane.dev | Existing section anchors | Cyan infrastructure field guide and verified install command; no public screenshot or GUI product |

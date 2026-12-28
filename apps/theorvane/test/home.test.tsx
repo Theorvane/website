@@ -16,7 +16,7 @@ describe("Theorvane homepage", () => {
 		expect(screen.getByRole("main")).toBeTruthy();
 		expect(screen.getByRole("navigation", { name: /primary/i })).toBeTruthy();
 		expect(screen.getByRole("link", { name: /explore typemcp/i }).getAttribute("href")).toBe(
-			"https://typemcp.theorvane.tech/",
+			"https://typemcp.theorvane.dev/",
 		);
 		expect(screen.getByText(/compile to the MCP SDK/i)).toBeTruthy();
 		expect(screen.queryByText(/building mcp servers with framework-neutral runtime contracts/i)).toBeNull();
@@ -30,12 +30,12 @@ describe("Theorvane homepage", () => {
 
 		const footer = screen.getByRole("contentinfo");
 		expect(screen.getByRole("navigation", { name: /Theorvane footer/i })).toBeTruthy();
-		expect(footer.querySelector('a[href="https://typemcp.theorvane.tech/"]')).toBeTruthy();
-		expect(footer.querySelector('a[href="https://typechain.theorvane.tech/"]')).toBeTruthy();
+		expect(footer.querySelector('a[href="https://typemcp.theorvane.dev/"]')).toBeTruthy();
+		expect(footer.querySelector('a[href="https://typechain.theorvane.dev/"]')).toBeTruthy();
 		expect(footer.querySelector('a[href="https://openscene.app/"]')).toBeTruthy();
-		expect(footer.querySelector('a[href="https://labfox.theorvane.tech/"]')).toBeTruthy();
-		expect(footer.querySelector('a[href="https://planguard.theorvane.tech/"]')).toBeTruthy();
-		expect(footer.querySelector('a[href="https://proxmox.theorvane.tech/"]')).toBeTruthy();
+		expect(footer.querySelector('a[href="https://labfox.theorvane.dev/"]')).toBeTruthy();
+		expect(footer.querySelector('a[href="https://planguard.theorvane.dev/"]')).toBeTruthy();
+		expect(footer.querySelector('a[href="https://proxmox.theorvane.dev/"]')).toBeTruthy();
 	});
 
 	it("offers a product index with all canonical destinations", () => {
@@ -43,8 +43,8 @@ describe("Theorvane homepage", () => {
 
 		expect(screen.getAllByRole("link", { name: /explore products/i })[0]?.getAttribute("href")).toBe("#products");
 		expect(screen.getByRole("heading", { name: /choose a focused tool/i })).toBeTruthy();
-		expect(screen.getAllByRole("link", { name: /typemcp/i }).some((link) => link.getAttribute("href") === "https://typemcp.theorvane.tech/")).toBe(true);
-		expect(screen.getAllByRole("link", { name: /typechain/i }).some((link) => link.getAttribute("href") === "https://typechain.theorvane.tech/")).toBe(true);
+		expect(screen.getAllByRole("link", { name: /typemcp/i }).some((link) => link.getAttribute("href") === "https://typemcp.theorvane.dev/")).toBe(true);
+		expect(screen.getAllByRole("link", { name: /typechain/i }).some((link) => link.getAttribute("href") === "https://typechain.theorvane.dev/")).toBe(true);
 		expect(screen.getAllByRole("link", { name: /openscene/i }).some((link) => link.getAttribute("href") === "https://openscene.app/")).toBe(true);
 	});
 
@@ -55,8 +55,8 @@ describe("Theorvane homepage", () => {
 		expect(studio).toBeTruthy();
 		expect(screen.getByRole("heading", { name: /tools with clear.*boundaries/i })).toBeTruthy();
 		expect(screen.queryByRole("region", { name: "Editorial Signal passage" })).toBeNull();
-		expect(screen.getByRole("link", { name: "Explore TypeMCP ↗" }).getAttribute("href")).toBe("https://typemcp.theorvane.tech/");
-		expect(screen.getByRole("link", { name: "Explore TypeChain ↗" }).getAttribute("href")).toBe("https://typechain.theorvane.tech/");
+		expect(screen.getByRole("link", { name: "Explore TypeMCP ↗" }).getAttribute("href")).toBe("https://typemcp.theorvane.dev/");
+		expect(screen.getByRole("link", { name: "Explore TypeChain ↗" }).getAttribute("href")).toBe("https://typechain.theorvane.dev/");
 		expect(screen.getByRole("link", { name: "Explore OpenScene ↗" }).getAttribute("href")).toBe("https://openscene.app/");
 	});
 
@@ -65,7 +65,7 @@ describe("Theorvane homepage", () => {
 
 		expect(screen.getByRole("heading", { name: "TypeChain" })).toBeTruthy();
 		expect(screen.getByRole("link", { name: /explore typechain/i }).getAttribute("href")).toBe(
-			"https://typechain.theorvane.tech/",
+			"https://typechain.theorvane.dev/",
 		);
 		expect(screen.getByText(/decorator-first, type-safe authoring layer for LangChain JS tools and agents/i)).toBeTruthy();
 		expect(screen.getByText(/models, credentials, policy enforcement, and deployment/i)).toBeTruthy();
@@ -86,9 +86,9 @@ describe("Theorvane homepage", () => {
 		render(createElement(HomePage));
 
 		for (const [name, href] of [
-			["LabFox", "https://labfox.theorvane.tech/"],
-			["PlanGuard", "https://planguard.theorvane.tech/"],
-			["Proxmox MCP", "https://proxmox.theorvane.tech/"],
+			["LabFox", "https://labfox.theorvane.dev/"],
+			["PlanGuard", "https://planguard.theorvane.dev/"],
+			["Proxmox MCP", "https://proxmox.theorvane.dev/"],
 		] as const) {
 			expect(screen.getByRole("heading", { name })).toBeTruthy();
 			expect(screen.getByRole("link", { name: `Explore ${name} ↗` }).getAttribute("href")).toBe(href);

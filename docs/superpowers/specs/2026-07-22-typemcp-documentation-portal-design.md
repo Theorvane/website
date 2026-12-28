@@ -7,7 +7,7 @@
 
 ## Purpose
 
-Expand `https://typemcp.theorvane.tech` from a product landing page into a public documentation portal for TypeMCP. The portal must give developers a fast route from product context to installation, configuration, API contracts, architecture, and release-boundary details.
+Expand `https://typemcp.theorvane.dev` from a product landing page into a public documentation portal for TypeMCP. The portal must give developers a fast route from product context to installation, configuration, API contracts, architecture, and release-boundary details.
 
 The TypeORM documentation site is a reference for high-level information architecture: product navigation, grouped documentation, clear page hierarchy, persistent navigation, and readable code-oriented content. TypeMCP must not copy TypeORM’s artwork, components, branding, wording, or layout details.
 
