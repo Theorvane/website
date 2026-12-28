@@ -4,7 +4,7 @@ import "@theorvane/ui/showcase.css";
 import "./globals.css";
 import "./landing.css";
 
-const siteUrl = new URL("https://typemcp.theorvane.tech");
+const siteUrl = new URL("https://typemcp.theorvane.dev");
 const title = "TypeMCP — strict TypeScript MCP runtime";
 const description = "Declare, validate, and compile MCP server surfaces with strict TypeScript decorators.";
 
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 	description,
 	applicationName: "TypeMCP",
 	keywords: ["TypeMCP", "Model Context Protocol", "MCP server", "TypeScript decorators", "MCP SDK", "Streamable HTTP", "LangChain tools", "open source"],
-	authors: [{ name: "Theorvane", url: "https://theorvane.tech" }],
+	authors: [{ name: "Theorvane", url: "https://theorvane.dev" }],
 	creator: "Theorvane",
 	publisher: "Theorvane",
 	category: "technology",

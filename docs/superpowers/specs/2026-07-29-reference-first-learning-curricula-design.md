@@ -190,9 +190,9 @@ Only after both source-main SHAs exist:
 
 After website release promotion, verify HTTP success and expected route titles/content for:
 
-- `https://typemcp.theorvane.tech/docs`;
+- `https://typemcp.theorvane.dev/docs`;
 - TypeMCP project setup, foundation, and runtime continuation pages;
-- `https://typechain.theorvane.tech/docs`;
+- `https://typechain.theorvane.dev/docs`;
 - TypeChain foundation and policy/composition pages;
 - both product homes at desktop and narrow viewport sizes.
 

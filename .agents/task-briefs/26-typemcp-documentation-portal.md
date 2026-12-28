@@ -2,7 +2,7 @@
 
 ## Scope
 
-Create the static English documentation portal at `https://typemcp.theorvane.tech/docs` from the approved 13-document manifest at TypeMCP commit `6480a45887a262f354f5691d3d3d19ca04304e96`.
+Create the static English documentation portal at `https://typemcp.theorvane.dev/docs` from the approved 13-document manifest at TypeMCP commit `6480a45887a262f354f5691d3d3d19ca04304e96`.
 
 ## Product boundary
 

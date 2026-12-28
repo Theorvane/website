@@ -82,7 +82,7 @@ function schemaFor(locale: Locale, slug?: string | undefined) {
 				inLanguage: locale,
 				isPartOf: { "@id": `${siteUrl}/#website` },
 				about: { "@id": `${siteUrl}/#application` },
-				publisher: { "@id": "https://theorvane.tech/#organization" },
+				publisher: { "@id": "https://theorvane.dev/#organization" },
 			},
 			{ "@type": "BreadcrumbList", "@id": `${url}#breadcrumbs`, itemListElement: crumbs },
 		],

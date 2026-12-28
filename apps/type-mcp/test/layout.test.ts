@@ -24,10 +24,10 @@ describe("TypeMCP metadata", () => {
 	});
 
 	it("publishes canonical, indexing, and social metadata for its product subdomain", () => {
-		expect(metadata.metadataBase?.toString()).toBe("https://typemcp.theorvane.tech/");
+		expect(metadata.metadataBase?.toString()).toBe("https://typemcp.theorvane.dev/");
 		expect(metadata.alternates?.canonical).toBe("/");
 		expect(metadata.robots).toMatchObject({ index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } });
-		expect(metadata.openGraph?.url?.toString()).toBe("https://typemcp.theorvane.tech/");
+		expect(metadata.openGraph?.url?.toString()).toBe("https://typemcp.theorvane.dev/");
 		expect((metadata.openGraph as { siteName?: string } | undefined)?.siteName).toBe("TypeMCP");
 		expect((metadata.twitter as { card?: string } | undefined)?.card).toBe("summary_large_image");
 		expect(metadata.applicationName).toBe("TypeMCP");

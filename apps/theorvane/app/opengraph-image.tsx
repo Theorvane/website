@@ -45,7 +45,7 @@ export default function OpenGraphImage() {
 				</div>
 
 				<div style={{ display: "flex", justifyContent: "space-between", fontSize: 26, color: muted }}>
-					<div style={{ display: "flex" }}>theorvane.tech</div>
+					<div style={{ display: "flex" }}>theorvane.dev</div>
 					<div style={{ display: "flex" }}>INDEPENDENT SOFTWARE STUDIO</div>
 				</div>
 			</div>

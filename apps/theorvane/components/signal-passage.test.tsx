@@ -22,14 +22,14 @@ describe("SignalPassage", () => {
 		const scenes = [
 			{
 				alt: "TypeMCP editorial artwork showing a declared contract in porcelain and magenta.",
-				href: "https://typemcp.theorvane.tech/",
+				href: "https://typemcp.theorvane.dev/",
 				image: "/editorial-signal/passage/declare.webp",
 				link: "Visit TypeMCP ↗",
 				label: "Declare",
 			},
 			{
 				alt: "TypeChain editorial artwork showing typed composition at a deliberate edge.",
-				href: "https://typechain.theorvane.tech/",
+				href: "https://typechain.theorvane.dev/",
 				image: "/editorial-signal/passage/compose.webp",
 				link: "Visit TypeChain ↗",
 				label: "Compose",

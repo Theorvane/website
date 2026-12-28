@@ -5,7 +5,7 @@ import "@theorvane/ui/showcase.css";
 import "./globals.css";
 import "./landing.css";
 
-const siteUrl = new URL("https://typechain.theorvane.tech");
+const siteUrl = new URL("https://typechain.theorvane.dev");
 const title = "TypeChain — typed LangChain tools and agents";
 const description = "Decorator-first, type-safe authoring for LangChain JS tools and agents with explicit runtime boundaries.";
 
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 	description,
 	applicationName: "TypeChain",
 	keywords: ["TypeChain", "LangChain JS", "LangChain tools", "TypeScript decorators", "Stage 3 decorators", "LangGraph", "TypeMCP bridge", "open source"],
-	authors: [{ name: "Theorvane", url: "https://theorvane.tech" }],
+	authors: [{ name: "Theorvane", url: "https://theorvane.dev" }],
 	creator: "Theorvane",
 	publisher: "Theorvane",
 	category: "technology",

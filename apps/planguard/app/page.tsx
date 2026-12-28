@@ -1,8 +1,8 @@
 import { ExternalLink, SkipLink } from "@theorvane/ui";
 
 const github = "https://github.com/Theorvane/planguard";
-const studio = "https://theorvane.tech/";
-const siteUrl = "https://planguard.theorvane.tech/";
+const studio = "https://theorvane.dev/";
+const siteUrl = "https://planguard.theorvane.dev/";
 
 const features = [
 	{

@@ -6,7 +6,7 @@
 
 ## 1. Outcome
 
-Turn `theorvane.tech` from a conventional product index with an isolated video into a single, immersive, scroll-driven studio world. The visitor moves through five native cinematic scenes while the entire page remains visually alive through an ambient background system. The experience must be striking without hiding the product boundaries, semantic content, or real destinations.
+Turn `theorvane.dev` from a conventional product index with an isolated video into a single, immersive, scroll-driven studio world. The visitor moves through five native cinematic scenes while the entire page remains visually alive through an ambient background system. The experience must be striking without hiding the product boundaries, semantic content, or real destinations.
 
 No generated visual may contain readable text, logos, product UI, or imply unshipped capabilities. HTML owns all claims, labels, navigation, and calls to action.
 

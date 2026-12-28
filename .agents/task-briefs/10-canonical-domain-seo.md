@@ -6,14 +6,14 @@
 
 ## Goal
 
-Make `https://theorvane.tech` the canonical, crawlable Theorvane homepage with accurate search and social metadata.
+Make `https://theorvane.dev` the canonical, crawlable Theorvane homepage with accurate search and social metadata.
 
 ## Scope
 
 - Canonical metadata, robots directives, Open Graph, Twitter, and JSON-LD.
 - Generated `robots.txt` and `sitemap.xml`.
-- Verification that the externally managed Vercel `www.theorvane.tech` → apex 308 redirect is active.
-- The Theorvane homepage’s TypeMCP destination uses the verified `typemcp.theorvane.tech` site.
+- Verification that the externally managed Vercel `www.theorvane.dev` → apex 308 redirect is active.
+- The Theorvane homepage’s TypeMCP destination uses the verified `typemcp.theorvane.dev` site.
 
 ## Test-first evidence
 

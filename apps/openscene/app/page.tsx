@@ -30,8 +30,8 @@ const downloads = [
 const schema = {
 	"@context": "https://schema.org",
 	"@graph": [
-		{ "@type": "SoftwareApplication", "@id": `${siteUrl}#application`, name: "OpenScene", url: siteUrl, applicationCategory: "VideoApplication", operatingSystem: "macOS, Windows, Linux", description: "A local-first desktop video editor with an editing assistant, timeline, connected canvas, transcript-grounded shorts and FFmpeg export.", isAccessibleForFree: true, license: "https://opensource.org/licenses/MIT", codeRepository: repositoryUrl, softwareVersion: releaseVersion, downloadUrl: `${siteUrl}#download`, softwareRequirements: "FFmpeg on the host machine for export; Node.js 22 or newer to run from source", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, author: { "@id": "https://theorvane.tech/#organization" } },
-		{ "@type": "WebSite", "@id": `${siteUrl}#website`, name: "OpenScene", url: siteUrl, inLanguage: "en", publisher: { "@id": "https://theorvane.tech/#organization" } },
+		{ "@type": "SoftwareApplication", "@id": `${siteUrl}#application`, name: "OpenScene", url: siteUrl, applicationCategory: "VideoApplication", operatingSystem: "macOS, Windows, Linux", description: "A local-first desktop video editor with an editing assistant, timeline, connected canvas, transcript-grounded shorts and FFmpeg export.", isAccessibleForFree: true, license: "https://opensource.org/licenses/MIT", codeRepository: repositoryUrl, softwareVersion: releaseVersion, downloadUrl: `${siteUrl}#download`, softwareRequirements: "FFmpeg on the host machine for export; Node.js 22 or newer to run from source", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, author: { "@id": "https://theorvane.dev/#organization" } },
+		{ "@type": "WebSite", "@id": `${siteUrl}#website`, name: "OpenScene", url: siteUrl, inLanguage: "en", publisher: { "@id": "https://theorvane.dev/#organization" } },
 		{ "@type": "FAQPage", "@id": `${siteUrl}#faq`, mainEntity: faq.map(([question, answer]) => ({ "@type": "Question", name: question, acceptedAnswer: { "@type": "Answer", text: answer } })) },
 	],
 };
@@ -365,7 +365,7 @@ export default function HomePage() {
 <li><a href="https://github.com/Theorvane/openscene" target="_blank" rel="noopener noreferrer">GitHub</a></li>
 <li><a href="/docs">Documentation</a></li>
 <li><a href="https://github.com/Theorvane/openscene/releases">Changelog</a></li>
-<li><a href="/docs/ko" hrefLang="ko">한국어 문서</a></li><li><a href="/docs/install">Install and run</a></li><li><a href="https://theorvane.tech/" target="_blank" rel="noopener noreferrer">Theorvane ↗</a></li></ul>
+<li><a href="/docs/ko" hrefLang="ko">한국어 문서</a></li><li><a href="/docs/install">Install and run</a></li><li><a href="https://theorvane.dev/" target="_blank" rel="noopener noreferrer">Theorvane ↗</a></li></ul>
 </div>
 </nav>
 </footer>

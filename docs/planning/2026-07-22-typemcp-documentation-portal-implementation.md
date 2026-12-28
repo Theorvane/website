@@ -2,7 +2,7 @@
 
 > **For Hermes:** Use `subagent-driven-development` to execute this plan task-by-task, including a fresh specification review and code-quality review per task.
 
-**Goal:** Turn `typemcp.theorvane.tech` into an English product site and static documentation portal that renders approved TypeMCP source documents from a pinned `Theorvane/type-mcp` commit.
+**Goal:** Turn `typemcp.theorvane.dev` into an English product site and static documentation portal that renders approved TypeMCP source documents from a pinned `Theorvane/type-mcp` commit.
 
 **Architecture:** `apps/type-mcp` remains an App Router application. A typed public-document manifest names every allowed `Theorvane/type-mcp/docs/` source file, its route, group, order, summary, and release-boundary classification. A prebuild synchronizer downloads only those raw Markdown files at a fixed commit into an ignored local cache; server-only document utilities validate, parse, and render that cache into static `/docs` routes. There is no browser-time GitHub fetch or arbitrary Markdown ingestion.
 
@@ -280,7 +280,7 @@ Run the focused metadata and responsive contract tests. Expected: FAIL because s
 
 **Step 3: Implement minimal discoverability and CSS**
 
-Set `metadataBase` to `https://typemcp.theorvane.tech`, update root metadata only with accurate product/docs descriptions, and generate sitemap entries from the manifest. Use CSS grid with a readable article measure, `minmax(0, ...)` tracks, sticky sidebars only where viewport space permits, and `overflow-x:auto` on code/table wrappers. Preserve visible focus and `prefers-reduced-motion` behavior.
+Set `metadataBase` to `https://typemcp.theorvane.dev`, update root metadata only with accurate product/docs descriptions, and generate sitemap entries from the manifest. Use CSS grid with a readable article measure, `minmax(0, ...)` tracks, sticky sidebars only where viewport space permits, and `overflow-x:auto` on code/table wrappers. Preserve visible focus and `prefers-reduced-motion` behavior.
 
 **Step 4: Verify green**
 
@@ -338,7 +338,7 @@ git commit -m "test(docs): verify TypeMCP static portal build"
 
 **Step 1: Write failing documentation contract**
 
-Add a Node contract test requiring the README and TypeMCP app navigation to link `https://typemcp.theorvane.tech/docs` and requiring no copy to describe repository-development APIs as published npm behavior.
+Add a Node contract test requiring the README and TypeMCP app navigation to link `https://typemcp.theorvane.dev/docs` and requiring no copy to describe repository-development APIs as published npm behavior.
 
 **Step 2: Verify red**
 
@@ -395,4 +395,4 @@ Confirm latest-head `sjungwon03-ai` approval, `verify`, and `release-promotion` 
 
 **Step 3: Merge and verify production**
 
-After a normal squash merge, verify `https://typemcp.theorvane.tech/docs`, at least one route per group, `/sitemap.xml`, canonical metadata, the source link commit, and no 404s on sidebar destinations. Close the release Issue only after live evidence is recorded.
+After a normal squash merge, verify `https://typemcp.theorvane.dev/docs`, at least one route per group, `/sitemap.xml`, canonical metadata, the source link commit, and no 404s on sidebar destinations. Close the release Issue only after live evidence is recorded.

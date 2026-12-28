@@ -47,7 +47,7 @@ export default function OpenGraphImage() {
 				</div>
 
 				<div style={{ display: "flex", justifyContent: "space-between", fontSize: 26, color: muted }}>
-					<div style={{ display: "flex" }}>typemcp.theorvane.tech</div>
+					<div style={{ display: "flex" }}>typemcp.theorvane.dev</div>
 					<div style={{ display: "flex" }}>Theorvane</div>
 				</div>
 			</div>

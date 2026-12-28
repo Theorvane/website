@@ -27,6 +27,6 @@ test("source documentation lists the independently deployable OpenScene and Type
 		assert.match(content, /apps\/openscene/);
 		assert.match(content, /https:\/\/openscene\.app/);
 		assert.match(content, /apps\/type-chain/);
-		assert.match(content, /https:\/\/typechain\.theorvane\.tech/);
+		assert.match(content, /https:\/\/typechain\.theorvane\.dev/);
 	}
 });

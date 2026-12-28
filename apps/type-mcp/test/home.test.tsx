@@ -12,7 +12,7 @@ describe("TypeMCP homepage", () => {
 		expect(footer.textContent).toContain("TypeMCP");
 		expect(screen.getByRole("navigation", { name: /TypeMCP footer/i })).toBeTruthy();
 		expect(screen.getAllByRole("link", { name: /documentation/i }).some((link) => link.getAttribute("href") === "/docs")).toBe(true);
-		expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.tech/");
+		expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.dev/");
 	});
 
 	it("renders the product-specific contract surface with its official mark", () => {
@@ -61,12 +61,12 @@ describe("TypeMCP homepage", () => {
 				expect.objectContaining({
 					"@type": "SoftwareSourceCode",
 					name: "TypeMCP",
-					url: "https://typemcp.theorvane.tech/",
+					url: "https://typemcp.theorvane.dev/",
 					codeRepository: "https://github.com/Theorvane/type-mcp",
 					programmingLanguage: "TypeScript",
 					license: "https://opensource.org/licenses/MIT",
 				}),
-				expect.objectContaining({ "@type": "WebSite", name: "TypeMCP", url: "https://typemcp.theorvane.tech/" }),
+				expect.objectContaining({ "@type": "WebSite", name: "TypeMCP", url: "https://typemcp.theorvane.dev/" }),
 			]),
 		);
 	});

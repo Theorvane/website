@@ -4,7 +4,7 @@ import { ArticleToc, DocsSidebar, DocumentPager, MarkdownArticle } from "../../.
 import { availableLocales, documentEditions, documentLocale, localizedRoute } from "../../../lib/docs/manifest";
 import { getAllDocuments, getDocument } from "../../../lib/docs/repository";
 import { defaultDocumentLocale, type DocumentLocale } from "../../../lib/docs/types";
-const canonicalBase = "https://typechain.theorvane.tech";
+const canonicalBase = "https://typechain.theorvane.dev";
 export function generateStaticParams() { return documentEditions().map((edition)=>({ slug:edition.document.route.replace("/docs/","").split("/") })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string[] }> }): Promise<Metadata> { const route=`/docs/${(await params).slug.join("/")}`; const document=await getDocument(route); if (!document) return {}; const title=`${document.title} | TypeChain`; const description=document.document.summary; return { title, description, alternates:{canonical:route,languages:localeAlternates(route,document.locale)}, openGraph:{type:"article",title,description,url:`${canonicalBase}${route}`,siteName:"TypeChain",locale:openGraphLocale(document.locale)}, twitter:{card:"summary_large_image",title,description}}; }
 /**
@@ -24,7 +24,7 @@ function openGraphLocale(locale: DocumentLocale): string {
 
 /** Marks each document as technical documentation about the published package, with a crawlable trail back to it. */
 function documentSchema(route: string, title: string, summary: string, locale: DocumentLocale) { const url=`${canonicalBase}${route}`; return { "@context":"https://schema.org", "@graph":[
-  { "@type":"TechArticle", "@id":`${url}#article`, headline:title, description:summary, url, inLanguage:locale, isPartOf:{"@id":`${canonicalBase}/#website`}, about:{"@id":`${canonicalBase}/#package`}, publisher:{"@id":"https://theorvane.tech/#organization"} },
+  { "@type":"TechArticle", "@id":`${url}#article`, headline:title, description:summary, url, inLanguage:locale, isPartOf:{"@id":`${canonicalBase}/#website`}, about:{"@id":`${canonicalBase}/#package`}, publisher:{"@id":"https://theorvane.dev/#organization"} },
   { "@type":"BreadcrumbList", "@id":`${url}#breadcrumbs`, itemListElement:[
     { "@type":"ListItem", position:1, name:"TypeChain", item:`${canonicalBase}/` },
     { "@type":"ListItem", position:2, name:"Documentation", item:`${canonicalBase}/docs` },

@@ -12,7 +12,7 @@ describe("TypeChain homepage", () => {
     expect(footer.textContent).toContain("TypeChain");
     expect(screen.getByRole("navigation", { name: /TypeChain footer/i })).toBeTruthy();
     expect(screen.getAllByRole("link", { name: /documentation/i }).some((link) => link.getAttribute("href") === "/docs")).toBe(true);
-    expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.tech/");
+    expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.dev/");
   });
 
   it("renders the product-specific ownership surface with its official mark", () => {
@@ -47,12 +47,12 @@ describe("TypeChain homepage", () => {
         expect.objectContaining({
           "@type": "SoftwareSourceCode",
           name: "TypeChain",
-          url: "https://typechain.theorvane.tech/",
+          url: "https://typechain.theorvane.dev/",
           codeRepository: "https://github.com/Theorvane/type-chain",
           programmingLanguage: "TypeScript",
           license: "https://opensource.org/licenses/MIT",
         }),
-        expect.objectContaining({ "@type": "WebSite", name: "TypeChain", url: "https://typechain.theorvane.tech/" }),
+        expect.objectContaining({ "@type": "WebSite", name: "TypeChain", url: "https://typechain.theorvane.dev/" }),
       ]),
     );
   });

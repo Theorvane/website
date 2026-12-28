@@ -13,7 +13,7 @@ describe("OpenScene homepage", () => {
 		expect(footer.textContent).toContain("OpenScene");
 		expect(screen.getByRole("navigation", { name: /OpenScene footer/i })).toBeTruthy();
 		expect(screen.getAllByRole("link", { name: /releases/i }).some((link) => link.getAttribute("href") === "https://github.com/Theorvane/openscene/releases")).toBe(true);
-		expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.tech/");
+		expect(screen.getByRole("link", { name: /Theorvane/i }).getAttribute("href")).toBe("https://theorvane.dev/");
 	});
 
 	it("preserves real development-build editor and canvas evidence in the Juice layout", () => {
